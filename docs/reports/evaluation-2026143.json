@@ -1,0 +1,7324 @@
+{
+  "result": {
+    "strategy": {
+      "red": 1.205,
+      "blue": 0.065,
+      "best": 1.205,
+      "joint": [
+        [
+          36,
+          2
+        ],
+        [
+          85,
+          8
+        ],
+        [
+          56,
+          3
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "tickets": 200
+    },
+    "control": {
+      "red": 1.09293,
+      "blue": 0.06243,
+      "best": 1.09293,
+      "joint": [
+        [
+          49954,
+          3314
+        ],
+        [
+          81959,
+          5425
+        ],
+        [
+          44851,
+          2996
+        ],
+        [
+          9827,
+          695
+        ],
+        [
+          898,
+          55
+        ],
+        [
+          25,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "tickets": 200000
+    },
+    "total": 200,
+    "uncertain": [],
+    "details": [
+      {
+        "start": "2024146",
+        "end": "2025094",
+        "actual": {
+          "issue": "2025095",
+          "date": "2025-08-19",
+          "redBalls": [
+            15,
+            16,
+            22,
+            23,
+            26,
+            32
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              11,
+              14,
+              17,
+              24,
+              27
+            ],
+            "blueBall": 15,
+            "score": 81.130952381,
+            "pairScore": 4.066666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.089,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2024147",
+        "end": "2025095",
+        "actual": {
+          "issue": "2025096",
+          "date": "2025-08-21",
+          "redBalls": [
+            7,
+            9,
+            11,
+            12,
+            16,
+            29
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              11,
+              14,
+              17,
+              23,
+              24,
+              25
+            ],
+            "blueBall": 12,
+            "score": 80.025297619,
+            "pairScore": 3.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.048,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2024148",
+        "end": "2025096",
+        "actual": {
+          "issue": "2025097",
+          "date": "2025-08-24",
+          "redBalls": [
+            3,
+            5,
+            16,
+            23,
+            26,
+            31
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              11,
+              14,
+              16,
+              17,
+              23,
+              24
+            ],
+            "blueBall": 15,
+            "score": 80.6875,
+            "pairScore": 3.466666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2024149",
+        "end": "2025097",
+        "actual": {
+          "issue": "2025098",
+          "date": "2025-08-26",
+          "redBalls": [
+            5,
+            8,
+            13,
+            17,
+            18,
+            29
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              11,
+              12,
+              16,
+              17,
+              23,
+              26
+            ],
+            "blueBall": 15,
+            "score": 80.375,
+            "pairScore": 3.0666666666666664,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.047,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2024150",
+        "end": "2025098",
+        "actual": {
+          "issue": "2025099",
+          "date": "2025-08-28",
+          "redBalls": [
+            9,
+            11,
+            15,
+            17,
+            22,
+            26
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              11,
+              13,
+              16,
+              17,
+              23,
+              29
+            ],
+            "blueBall": 15,
+            "score": 80.955357143,
+            "pairScore": 3.533333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.101,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2024151",
+        "end": "2025099",
+        "actual": {
+          "issue": "2025100",
+          "date": "2025-08-31",
+          "redBalls": [
+            12,
+            16,
+            17,
+            25,
+            30,
+            31
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              11,
+              15,
+              16,
+              17,
+              23,
+              26
+            ],
+            "blueBall": 14,
+            "score": 83.334821429,
+            "pairScore": 3.6,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.077,
+        "randomBlue": 0.049
+      },
+      {
+        "start": "2025001",
+        "end": "2025100",
+        "actual": {
+          "issue": "2025101",
+          "date": "2025-09-02",
+          "redBalls": [
+            5,
+            8,
+            9,
+            10,
+            16,
+            21
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              11,
+              12,
+              16,
+              17,
+              26
+            ],
+            "blueBall": 14,
+            "score": 83.848214286,
+            "pairScore": 3.4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.148,
+        "randomBlue": 0.056
+      },
+      {
+        "start": "2025002",
+        "end": "2025101",
+        "actual": {
+          "issue": "2025102",
+          "date": "2025-09-04",
+          "redBalls": [
+            4,
+            9,
+            16,
+            17,
+            18,
+            31
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              8,
+              9,
+              16,
+              17,
+              26
+            ],
+            "blueBall": 14,
+            "score": 83.641369048,
+            "pairScore": 3.3333333333333335,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.127,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2025003",
+        "end": "2025102",
+        "actual": {
+          "issue": "2025103",
+          "date": "2025-09-07",
+          "redBalls": [
+            13,
+            16,
+            21,
+            25,
+            28,
+            31
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              8,
+              9,
+              16,
+              17,
+              18,
+              31
+            ],
+            "blueBall": 14,
+            "score": 85.300595238,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025004",
+        "end": "2025103",
+        "actual": {
+          "issue": "2025104",
+          "date": "2025-09-09",
+          "redBalls": [
+            2,
+            5,
+            15,
+            16,
+            24,
+            32
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              16,
+              17,
+              21,
+              25,
+              31
+            ],
+            "blueBall": 16,
+            "score": 86.59375,
+            "pairScore": 4.2,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.026,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025005",
+        "end": "2025104",
+        "actual": {
+          "issue": "2025105",
+          "date": "2025-09-11",
+          "redBalls": [
+            4,
+            7,
+            18,
+            24,
+            26,
+            28
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              16,
+              17,
+              21,
+              25,
+              31
+            ],
+            "blueBall": 16,
+            "score": 86.011904762,
+            "pairScore": 4.2,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025006",
+        "end": "2025105",
+        "actual": {
+          "issue": "2025106",
+          "date": "2025-09-14",
+          "redBalls": [
+            4,
+            5,
+            17,
+            22,
+            26,
+            30
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              9,
+              16,
+              17,
+              18,
+              24
+            ],
+            "blueBall": 16,
+            "score": 82.105654762,
+            "pairScore": 3.7333333333333334,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.067,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025007",
+        "end": "2025106",
+        "actual": {
+          "issue": "2025107",
+          "date": "2025-09-16",
+          "redBalls": [
+            2,
+            3,
+            10,
+            15,
+            25,
+            33
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              16,
+              17,
+              18,
+              24
+            ],
+            "blueBall": 16,
+            "score": 83.607142857,
+            "pairScore": 3.6666666666666665,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.104,
+        "randomBlue": 0.072
+      },
+      {
+        "start": "2025008",
+        "end": "2025107",
+        "actual": {
+          "issue": "2025108",
+          "date": "2025-09-18",
+          "redBalls": [
+            1,
+            9,
+            14,
+            17,
+            22,
+            33
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              15,
+              16,
+              25,
+              26
+            ],
+            "blueBall": 16,
+            "score": 82.870535714,
+            "pairScore": 4.066666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.08
+      },
+      {
+        "start": "2025009",
+        "end": "2025108",
+        "actual": {
+          "issue": "2025109",
+          "date": "2025-09-21",
+          "redBalls": [
+            5,
+            6,
+            9,
+            17,
+            18,
+            31
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              15,
+              16,
+              17,
+              22
+            ],
+            "blueBall": 16,
+            "score": 80.706845238,
+            "pairScore": 4.133333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.12,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025010",
+        "end": "2025109",
+        "actual": {
+          "issue": "2025110",
+          "date": "2025-09-23",
+          "redBalls": [
+            1,
+            5,
+            11,
+            14,
+            16,
+            19
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              9,
+              17,
+              18,
+              33
+            ],
+            "blueBall": 7,
+            "score": 82.663690476,
+            "pairScore": 3.8666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.087,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2025011",
+        "end": "2025110",
+        "actual": {
+          "issue": "2025111",
+          "date": "2025-09-25",
+          "redBalls": [
+            9,
+            14,
+            18,
+            28,
+            31,
+            33
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              14,
+              16,
+              17,
+              33
+            ],
+            "blueBall": 7,
+            "score": 82.552083333,
+            "pairScore": 3.6,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.128,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025012",
+        "end": "2025111",
+        "actual": {
+          "issue": "2025112",
+          "date": "2025-09-28",
+          "redBalls": [
+            3,
+            9,
+            11,
+            13,
+            20,
+            32
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              14,
+              17,
+              18,
+              33
+            ],
+            "blueBall": 7,
+            "score": 85.855654762,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.06,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025013",
+        "end": "2025112",
+        "actual": {
+          "issue": "2025113",
+          "date": "2025-09-30",
+          "redBalls": [
+            8,
+            10,
+            13,
+            15,
+            24,
+            31
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              14,
+              17,
+              18,
+              33
+            ],
+            "blueBall": 7,
+            "score": 85.208333333,
+            "pairScore": 4.066666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025014",
+        "end": "2025113",
+        "actual": {
+          "issue": "2025114",
+          "date": "2025-10-05",
+          "redBalls": [
+            1,
+            20,
+            21,
+            25,
+            26,
+            27
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              14,
+              16,
+              18,
+              31
+            ],
+            "blueBall": 16,
+            "score": 84.336309524,
+            "pairScore": 4.066666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.109,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025015",
+        "end": "2025114",
+        "actual": {
+          "issue": "2025115",
+          "date": "2025-10-07",
+          "redBalls": [
+            2,
+            3,
+            8,
+            19,
+            24,
+            30
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              13,
+              14,
+              16,
+              25,
+              31
+            ],
+            "blueBall": 16,
+            "score": 80.078869048,
+            "pairScore": 4,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.128,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025016",
+        "end": "2025115",
+        "actual": {
+          "issue": "2025116",
+          "date": "2025-10-09",
+          "redBalls": [
+            2,
+            4,
+            8,
+            24,
+            28,
+            31
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              9,
+              13,
+              24,
+              31
+            ],
+            "blueBall": 16,
+            "score": 81.513392857,
+            "pairScore": 3.2,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.117,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2025017",
+        "end": "2025116",
+        "actual": {
+          "issue": "2025117",
+          "date": "2025-10-12",
+          "redBalls": [
+            6,
+            8,
+            17,
+            20,
+            25,
+            33
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              8,
+              9,
+              24,
+              31
+            ],
+            "blueBall": 16,
+            "score": 82.852678571,
+            "pairScore": 3.8666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.082,
+        "randomBlue": 0.078
+      },
+      {
+        "start": "2025018",
+        "end": "2025117",
+        "actual": {
+          "issue": "2025118",
+          "date": "2025-10-14",
+          "redBalls": [
+            1,
+            10,
+            11,
+            16,
+            24,
+            26
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              8,
+              24,
+              25,
+              31,
+              33
+            ],
+            "blueBall": 16,
+            "score": 85.938988095,
+            "pairScore": 4.266666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.073,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025019",
+        "end": "2025118",
+        "actual": {
+          "issue": "2025119",
+          "date": "2025-10-16",
+          "redBalls": [
+            6,
+            9,
+            23,
+            26,
+            28,
+            32
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              8,
+              24,
+              25,
+              26,
+              33
+            ],
+            "blueBall": 10,
+            "score": 81.513392857,
+            "pairScore": 3.8666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.047
+      },
+      {
+        "start": "2025020",
+        "end": "2025119",
+        "actual": {
+          "issue": "2025120",
+          "date": "2025-10-19",
+          "redBalls": [
+            1,
+            2,
+            4,
+            7,
+            13,
+            32
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              6,
+              8,
+              9,
+              24,
+              26
+            ],
+            "blueBall": 10,
+            "score": 81.373511905,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.091,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025021",
+        "end": "2025120",
+        "actual": {
+          "issue": "2025121",
+          "date": "2025-10-21",
+          "redBalls": [
+            6,
+            8,
+            10,
+            25,
+            29,
+            30
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              6,
+              8,
+              9,
+              24
+            ],
+            "blueBall": 7,
+            "score": 81.782738095,
+            "pairScore": 4.2,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.046,
+        "randomBlue": 0.046
+      },
+      {
+        "start": "2025022",
+        "end": "2025121",
+        "actual": {
+          "issue": "2025122",
+          "date": "2025-10-23",
+          "redBalls": [
+            16,
+            18,
+            19,
+            20,
+            25,
+            31
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              6,
+              8,
+              9,
+              10,
+              25
+            ],
+            "blueBall": 7,
+            "score": 84.943452381,
+            "pairScore": 4.866666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.062,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025023",
+        "end": "2025122",
+        "actual": {
+          "issue": "2025123",
+          "date": "2025-10-26",
+          "redBalls": [
+            7,
+            9,
+            23,
+            24,
+            25,
+            26
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              6,
+              8,
+              10,
+              16,
+              25
+            ],
+            "blueBall": 7,
+            "score": 81.84077381,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.028,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025024",
+        "end": "2025123",
+        "actual": {
+          "issue": "2025124",
+          "date": "2025-10-28",
+          "redBalls": [
+            1,
+            2,
+            18,
+            19,
+            21,
+            33
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              8,
+              9,
+              25,
+              26,
+              31
+            ],
+            "blueBall": 10,
+            "score": 80.71875,
+            "pairScore": 4.666666666666667,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.066,
+        "randomBlue": 0.083
+      },
+      {
+        "start": "2025025",
+        "end": "2025124",
+        "actual": {
+          "issue": "2025125",
+          "date": "2025-10-30",
+          "redBalls": [
+            3,
+            9,
+            12,
+            13,
+            26,
+            32
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              8,
+              18,
+              19,
+              25
+            ],
+            "blueBall": 13,
+            "score": 82.15327381,
+            "pairScore": 3.4,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.064,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025026",
+        "end": "2025125",
+        "actual": {
+          "issue": "2025126",
+          "date": "2025-11-02",
+          "redBalls": [
+            2,
+            12,
+            13,
+            16,
+            19,
+            25
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              8,
+              9,
+              18,
+              19,
+              25,
+              26
+            ],
+            "blueBall": 13,
+            "score": 82.398809524,
+            "pairScore": 3.2666666666666666,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.092,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025027",
+        "end": "2025126",
+        "actual": {
+          "issue": "2025127",
+          "date": "2025-11-04",
+          "redBalls": [
+            3,
+            9,
+            15,
+            17,
+            19,
+            28
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              13,
+              16,
+              19,
+              25
+            ],
+            "blueBall": 13,
+            "score": 84.62202381,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.051,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025028",
+        "end": "2025127",
+        "actual": {
+          "issue": "2025128",
+          "date": "2025-11-06",
+          "redBalls": [
+            2,
+            10,
+            18,
+            19,
+            24,
+            27
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              13,
+              19,
+              25,
+              26
+            ],
+            "blueBall": 10,
+            "score": 85.830357143,
+            "pairScore": 3.3333333333333335,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.079,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025029",
+        "end": "2025128",
+        "actual": {
+          "issue": "2025129",
+          "date": "2025-11-09",
+          "redBalls": [
+            3,
+            4,
+            7,
+            13,
+            20,
+            30
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              9,
+              13,
+              19,
+              25
+            ],
+            "blueBall": 13,
+            "score": 82.880952381,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.117,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025030",
+        "end": "2025129",
+        "actual": {
+          "issue": "2025130",
+          "date": "2025-11-11",
+          "redBalls": [
+            1,
+            5,
+            8,
+            14,
+            19,
+            23
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              9,
+              13,
+              19,
+              24
+            ],
+            "blueBall": 3,
+            "score": 85.754464286,
+            "pairScore": 4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.071,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025031",
+        "end": "2025130",
+        "actual": {
+          "issue": "2025131",
+          "date": "2025-11-13",
+          "redBalls": [
+            3,
+            13,
+            14,
+            18,
+            24,
+            31
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              8,
+              9,
+              13,
+              19
+            ],
+            "blueBall": 3,
+            "score": 83.1875,
+            "pairScore": 4.066666666666666,
+            "red": 2,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.089,
+        "randomBlue": 0.038
+      },
+      {
+        "start": "2025032",
+        "end": "2025131",
+        "actual": {
+          "issue": "2025132",
+          "date": "2025-11-16",
+          "redBalls": [
+            4,
+            8,
+            10,
+            21,
+            23,
+            32
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              13,
+              18,
+              19,
+              24
+            ],
+            "blueBall": 3,
+            "score": 85.498511905,
+            "pairScore": 4.333333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.104,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025033",
+        "end": "2025132",
+        "actual": {
+          "issue": "2025133",
+          "date": "2025-11-18",
+          "redBalls": [
+            5,
+            14,
+            17,
+            19,
+            20,
+            33
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              10,
+              13,
+              18,
+              19,
+              24
+            ],
+            "blueBall": 11,
+            "score": 84.101190476,
+            "pairScore": 3.933333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.085,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025034",
+        "end": "2025133",
+        "actual": {
+          "issue": "2025134",
+          "date": "2025-11-20",
+          "redBalls": [
+            3,
+            5,
+            9,
+            13,
+            26,
+            29
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              13,
+              14,
+              19,
+              23
+            ],
+            "blueBall": 3,
+            "score": 83.269345238,
+            "pairScore": 3.7333333333333334,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.108,
+        "randomBlue": 0.072
+      },
+      {
+        "start": "2025035",
+        "end": "2025134",
+        "actual": {
+          "issue": "2025135",
+          "date": "2025-11-23",
+          "redBalls": [
+            1,
+            2,
+            5,
+            9,
+            25,
+            32
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              5,
+              8,
+              13,
+              14,
+              19
+            ],
+            "blueBall": 7,
+            "score": 83.206845238,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.094,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025036",
+        "end": "2025135",
+        "actual": {
+          "issue": "2025136",
+          "date": "2025-11-25",
+          "redBalls": [
+            8,
+            10,
+            14,
+            23,
+            28,
+            32
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              5,
+              9,
+              13,
+              14,
+              19
+            ],
+            "blueBall": 10,
+            "score": 84.001488095,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025037",
+        "end": "2025136",
+        "actual": {
+          "issue": "2025137",
+          "date": "2025-11-27",
+          "redBalls": [
+            2,
+            8,
+            11,
+            23,
+            27,
+            29
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              10,
+              14,
+              23,
+              32
+            ],
+            "blueBall": 12,
+            "score": 82.855654762,
+            "pairScore": 3.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.087,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2025038",
+        "end": "2025137",
+        "actual": {
+          "issue": "2025138",
+          "date": "2025-11-30",
+          "redBalls": [
+            10,
+            13,
+            14,
+            23,
+            24,
+            27
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              8,
+              9,
+              14,
+              23
+            ],
+            "blueBall": 12,
+            "score": 85.626488095,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.095,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025039",
+        "end": "2025138",
+        "actual": {
+          "issue": "2025139",
+          "date": "2025-12-02",
+          "redBalls": [
+            2,
+            5,
+            17,
+            22,
+            30,
+            33
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              10,
+              13,
+              14,
+              23
+            ],
+            "blueBall": 12,
+            "score": 86.438988095,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.084,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025040",
+        "end": "2025139",
+        "actual": {
+          "issue": "2025140",
+          "date": "2025-12-04",
+          "redBalls": [
+            1,
+            3,
+            4,
+            12,
+            18,
+            24
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              8,
+              10,
+              14,
+              23
+            ],
+            "blueBall": 12,
+            "score": 85.550595238,
+            "pairScore": 4.866666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.086,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025041",
+        "end": "2025140",
+        "actual": {
+          "issue": "2025141",
+          "date": "2025-12-07",
+          "redBalls": [
+            2,
+            4,
+            5,
+            10,
+            12,
+            13
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              8,
+              10,
+              14,
+              23,
+              24
+            ],
+            "blueBall": 5,
+            "score": 87.611607143,
+            "pairScore": 5.666666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.13,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025042",
+        "end": "2025141",
+        "actual": {
+          "issue": "2025142",
+          "date": "2025-12-09",
+          "redBalls": [
+            2,
+            13,
+            15,
+            23,
+            27,
+            31
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              10,
+              13,
+              23,
+              24
+            ],
+            "blueBall": 5,
+            "score": 86.547619048,
+            "pairScore": 4.533333333333333,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.073,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025043",
+        "end": "2025142",
+        "actual": {
+          "issue": "2025143",
+          "date": "2025-12-11",
+          "redBalls": [
+            2,
+            9,
+            12,
+            13,
+            15,
+            24
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              10,
+              13,
+              23,
+              24
+            ],
+            "blueBall": 6,
+            "score": 87.424107143,
+            "pairScore": 4.666666666666667,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.108,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025044",
+        "end": "2025143",
+        "actual": {
+          "issue": "2025144",
+          "date": "2025-12-14",
+          "redBalls": [
+            1,
+            8,
+            15,
+            20,
+            26,
+            33
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              5,
+              10,
+              13,
+              24
+            ],
+            "blueBall": 6,
+            "score": 85.763392857,
+            "pairScore": 5.066666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.06,
+        "randomBlue": 0.073
+      },
+      {
+        "start": "2025045",
+        "end": "2025144",
+        "actual": {
+          "issue": "2025145",
+          "date": "2025-12-16",
+          "redBalls": [
+            11,
+            12,
+            15,
+            18,
+            25,
+            32
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              10,
+              13,
+              15,
+              24
+            ],
+            "blueBall": 5,
+            "score": 83.56547619,
+            "pairScore": 5.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.08,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025046",
+        "end": "2025145",
+        "actual": {
+          "issue": "2025146",
+          "date": "2025-12-18",
+          "redBalls": [
+            5,
+            7,
+            12,
+            24,
+            26,
+            28
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              10,
+              12,
+              13,
+              15,
+              24
+            ],
+            "blueBall": 3,
+            "score": 83.208333333,
+            "pairScore": 5.4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.111,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025047",
+        "end": "2025146",
+        "actual": {
+          "issue": "2025147",
+          "date": "2025-12-21",
+          "redBalls": [
+            1,
+            3,
+            5,
+            8,
+            22,
+            33
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              12,
+              13,
+              15,
+              24
+            ],
+            "blueBall": 16,
+            "score": 84.15625,
+            "pairScore": 4.333333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.089,
+        "randomBlue": 0.051
+      },
+      {
+        "start": "2025048",
+        "end": "2025147",
+        "actual": {
+          "issue": "2025148",
+          "date": "2025-12-23",
+          "redBalls": [
+            3,
+            4,
+            9,
+            10,
+            15,
+            22
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              8,
+              12,
+              15,
+              24,
+              33
+            ],
+            "blueBall": 14,
+            "score": 83.361607143,
+            "pairScore": 3.3333333333333335,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.111,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025049",
+        "end": "2025148",
+        "actual": {
+          "issue": "2025149",
+          "date": "2025-12-25",
+          "redBalls": [
+            1,
+            2,
+            4,
+            6,
+            22,
+            30
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              5,
+              8,
+              12,
+              15,
+              33
+            ],
+            "blueBall": 16,
+            "score": 83.099702381,
+            "pairScore": 3.2666666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.099,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025050",
+        "end": "2025149",
+        "actual": {
+          "issue": "2025150",
+          "date": "2025-12-28",
+          "redBalls": [
+            6,
+            13,
+            17,
+            19,
+            24,
+            31
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              5,
+              12,
+              15,
+              22
+            ],
+            "blueBall": 16,
+            "score": 83.635416667,
+            "pairScore": 3.1333333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.042,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025051",
+        "end": "2025150",
+        "actual": {
+          "issue": "2025151",
+          "date": "2025-12-30",
+          "redBalls": [
+            8,
+            9,
+            14,
+            22,
+            28,
+            30
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              4,
+              5,
+              22,
+              24
+            ],
+            "blueBall": 8,
+            "score": 81.861607143,
+            "pairScore": 4.466666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.098,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025052",
+        "end": "2025151",
+        "actual": {
+          "issue": "2026001",
+          "date": "2026-01-01",
+          "redBalls": [
+            2,
+            6,
+            11,
+            12,
+            13,
+            33
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              4,
+              8,
+              9,
+              22
+            ],
+            "blueBall": 8,
+            "score": 81.125,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.115,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025053",
+        "end": "2026001",
+        "actual": {
+          "issue": "2026002",
+          "date": "2026-01-04",
+          "redBalls": [
+            1,
+            5,
+            7,
+            18,
+            30,
+            32
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              6,
+              9,
+              13,
+              22
+            ],
+            "blueBall": 16,
+            "score": 85.236607143,
+            "pairScore": 4.533333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.143,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025054",
+        "end": "2026002",
+        "actual": {
+          "issue": "2026003",
+          "date": "2026-01-06",
+          "redBalls": [
+            5,
+            6,
+            9,
+            21,
+            28,
+            30
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              6,
+              13,
+              22,
+              30
+            ],
+            "blueBall": 8,
+            "score": 83.699404762,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.091,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025055",
+        "end": "2026003",
+        "actual": {
+          "issue": "2026004",
+          "date": "2026-01-08",
+          "redBalls": [
+            3,
+            7,
+            8,
+            9,
+            18,
+            32
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              6,
+              9,
+              13,
+              30
+            ],
+            "blueBall": 16,
+            "score": 85.933035714,
+            "pairScore": 4.8,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.084,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025056",
+        "end": "2026004",
+        "actual": {
+          "issue": "2026005",
+          "date": "2026-01-11",
+          "redBalls": [
+            1,
+            20,
+            22,
+            27,
+            30,
+            33
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              6,
+              8,
+              9,
+              30
+            ],
+            "blueBall": 16,
+            "score": 85.107142857,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.095,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025057",
+        "end": "2026005",
+        "actual": {
+          "issue": "2026006",
+          "date": "2026-01-13",
+          "redBalls": [
+            2,
+            6,
+            22,
+            23,
+            24,
+            28
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              5,
+              6,
+              9,
+              30,
+              33
+            ],
+            "blueBall": 10,
+            "score": 85.352678571,
+            "pairScore": 4.2,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.104,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025058",
+        "end": "2026006",
+        "actual": {
+          "issue": "2026007",
+          "date": "2026-01-15",
+          "redBalls": [
+            9,
+            13,
+            19,
+            27,
+            29,
+            30
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              5,
+              6,
+              9,
+              22,
+              30
+            ],
+            "blueBall": 10,
+            "score": 85.540178571,
+            "pairScore": 4.266666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.101,
+        "randomBlue": 0.084
+      },
+      {
+        "start": "2025059",
+        "end": "2026007",
+        "actual": {
+          "issue": "2026008",
+          "date": "2026-01-18",
+          "redBalls": [
+            6,
+            9,
+            16,
+            27,
+            31,
+            33
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              8,
+              9,
+              22,
+              28,
+              30
+            ],
+            "blueBall": 10,
+            "score": 86.232142857,
+            "pairScore": 4.8,
+            "red": 2,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.116,
+        "randomBlue": 0.056
+      },
+      {
+        "start": "2025060",
+        "end": "2026008",
+        "actual": {
+          "issue": "2026009",
+          "date": "2026-01-20",
+          "redBalls": [
+            3,
+            6,
+            13,
+            19,
+            23,
+            25
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              9,
+              22,
+              27,
+              30,
+              33
+            ],
+            "blueBall": 10,
+            "score": 87.136904762,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.076,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025061",
+        "end": "2026009",
+        "actual": {
+          "issue": "2026010",
+          "date": "2026-01-22",
+          "redBalls": [
+            4,
+            9,
+            10,
+            15,
+            19,
+            26
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              9,
+              13,
+              22,
+              30,
+              33
+            ],
+            "blueBall": 10,
+            "score": 87.388392857,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.027,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2025062",
+        "end": "2026010",
+        "actual": {
+          "issue": "2026011",
+          "date": "2026-01-25",
+          "redBalls": [
+            2,
+            3,
+            4,
+            20,
+            31,
+            32
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              6,
+              9,
+              13,
+              19,
+              30
+            ],
+            "blueBall": 10,
+            "score": 86.428571429,
+            "pairScore": 4.866666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.074,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025063",
+        "end": "2026011",
+        "actual": {
+          "issue": "2026012",
+          "date": "2026-01-27",
+          "redBalls": [
+            3,
+            5,
+            7,
+            16,
+            20,
+            24
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              4,
+              6,
+              9,
+              13,
+              19
+            ],
+            "blueBall": 10,
+            "score": 89.0625,
+            "pairScore": 4.266666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.105,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025064",
+        "end": "2026012",
+        "actual": {
+          "issue": "2026013",
+          "date": "2026-01-29",
+          "redBalls": [
+            4,
+            9,
+            12,
+            13,
+            16,
+            20
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              4,
+              6,
+              9,
+              19
+            ],
+            "blueBall": 10,
+            "score": 86.138392857,
+            "pairScore": 4.266666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.079,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025065",
+        "end": "2026013",
+        "actual": {
+          "issue": "2026014",
+          "date": "2026-02-01",
+          "redBalls": [
+            7,
+            13,
+            19,
+            22,
+            26,
+            32
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              4,
+              9,
+              13,
+              19,
+              20
+            ],
+            "blueBall": 10,
+            "score": 87.105654762,
+            "pairScore": 4.733333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.055,
+        "randomBlue": 0.049
+      },
+      {
+        "start": "2025066",
+        "end": "2026014",
+        "actual": {
+          "issue": "2026015",
+          "date": "2026-02-03",
+          "redBalls": [
+            7,
+            10,
+            13,
+            22,
+            27,
+            31
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              4,
+              9,
+              13,
+              19,
+              20
+            ],
+            "blueBall": 1,
+            "score": 83.236607143,
+            "pairScore": 4.733333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.111,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025067",
+        "end": "2026015",
+        "actual": {
+          "issue": "2026016",
+          "date": "2026-02-05",
+          "redBalls": [
+            4,
+            5,
+            9,
+            10,
+            27,
+            30
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              7,
+              9,
+              13,
+              20,
+              32
+            ],
+            "blueBall": 12,
+            "score": 81.867559524,
+            "pairScore": 4.466666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.149,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025068",
+        "end": "2026016",
+        "actual": {
+          "issue": "2026017",
+          "date": "2026-02-08",
+          "redBalls": [
+            1,
+            3,
+            5,
+            18,
+            29,
+            32
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              7,
+              9,
+              13,
+              27
+            ],
+            "blueBall": 12,
+            "score": 82.897321429,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.12,
+        "randomBlue": 0.072
+      },
+      {
+        "start": "2025069",
+        "end": "2026017",
+        "actual": {
+          "issue": "2026018",
+          "date": "2026-02-10",
+          "redBalls": [
+            11,
+            15,
+            17,
+            22,
+            25,
+            30
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              9,
+              13,
+              27,
+              32
+            ],
+            "blueBall": 12,
+            "score": 83.78125,
+            "pairScore": 3.8666666666666667,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025070",
+        "end": "2026018",
+        "actual": {
+          "issue": "2026019",
+          "date": "2026-02-12",
+          "redBalls": [
+            7,
+            8,
+            16,
+            17,
+            18,
+            30
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              13,
+              22,
+              30,
+              32
+            ],
+            "blueBall": 12,
+            "score": 80.1875,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.066,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2025071",
+        "end": "2026019",
+        "actual": {
+          "issue": "2026020",
+          "date": "2026-02-24",
+          "redBalls": [
+            1,
+            13,
+            14,
+            21,
+            24,
+            30
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              10,
+              13,
+              27,
+              30
+            ],
+            "blueBall": 12,
+            "score": 78.491071429,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.08,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025072",
+        "end": "2026020",
+        "actual": {
+          "issue": "2026021",
+          "date": "2026-02-26",
+          "redBalls": [
+            3,
+            13,
+            25,
+            26,
+            30,
+            31
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              5,
+              9,
+              13,
+              17,
+              30
+            ],
+            "blueBall": 1,
+            "score": 78.358630952,
+            "pairScore": 4.6,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.032,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025073",
+        "end": "2026021",
+        "actual": {
+          "issue": "2026022",
+          "date": "2026-03-01",
+          "redBalls": [
+            15,
+            18,
+            23,
+            25,
+            28,
+            32
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              13,
+              17,
+              18,
+              25,
+              30
+            ],
+            "blueBall": 4,
+            "score": 81.985119048,
+            "pairScore": 4.133333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.087,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2025074",
+        "end": "2026022",
+        "actual": {
+          "issue": "2026023",
+          "date": "2026-03-03",
+          "redBalls": [
+            1,
+            3,
+            8,
+            10,
+            23,
+            29
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              13,
+              15,
+              18,
+              25,
+              30
+            ],
+            "blueBall": 4,
+            "score": 82.581845238,
+            "pairScore": 4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.122,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025075",
+        "end": "2026023",
+        "actual": {
+          "issue": "2026024",
+          "date": "2026-03-05",
+          "redBalls": [
+            1,
+            2,
+            13,
+            21,
+            23,
+            29
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              13,
+              18,
+              25,
+              30
+            ],
+            "blueBall": 4,
+            "score": 83.296130952,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.115,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025076",
+        "end": "2026024",
+        "actual": {
+          "issue": "2026025",
+          "date": "2026-03-08",
+          "redBalls": [
+            2,
+            3,
+            15,
+            20,
+            23,
+            24
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              3,
+              13,
+              23,
+              25,
+              30
+            ],
+            "blueBall": 4,
+            "score": 83.089285714,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.09,
+        "randomBlue": 0.07
+      },
+      {
+        "start": "2025077",
+        "end": "2026025",
+        "actual": {
+          "issue": "2026026",
+          "date": "2026-03-10",
+          "redBalls": [
+            2,
+            9,
+            16,
+            22,
+            25,
+            29
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              3,
+              13,
+              15,
+              23
+            ],
+            "blueBall": 10,
+            "score": 84.476190476,
+            "pairScore": 4.666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.135,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025078",
+        "end": "2026026",
+        "actual": {
+          "issue": "2026027",
+          "date": "2026-03-12",
+          "redBalls": [
+            2,
+            13,
+            17,
+            18,
+            25,
+            26
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              3,
+              13,
+              23,
+              25
+            ],
+            "blueBall": 10,
+            "score": 82.324404762,
+            "pairScore": 4.8,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.091,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025079",
+        "end": "2026027",
+        "actual": {
+          "issue": "2026028",
+          "date": "2026-03-15",
+          "redBalls": [
+            2,
+            6,
+            9,
+            17,
+            25,
+            28
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              3,
+              13,
+              23,
+              25
+            ],
+            "blueBall": 13,
+            "score": 86.607142857,
+            "pairScore": 5,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.069,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2025080",
+        "end": "2026028",
+        "actual": {
+          "issue": "2026029",
+          "date": "2026-03-17",
+          "redBalls": [
+            6,
+            19,
+            22,
+            23,
+            28,
+            31
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              13,
+              17,
+              23,
+              25
+            ],
+            "blueBall": 13,
+            "score": 87.508928571,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.137,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025081",
+        "end": "2026029",
+        "actual": {
+          "issue": "2026030",
+          "date": "2026-03-19",
+          "redBalls": [
+            10,
+            11,
+            14,
+            19,
+            22,
+            24
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              13,
+              17,
+              23,
+              25
+            ],
+            "blueBall": 13,
+            "score": 86.066964286,
+            "pairScore": 4.933333333333334,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.033,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025082",
+        "end": "2026030",
+        "actual": {
+          "issue": "2026031",
+          "date": "2026-03-22",
+          "redBalls": [
+            3,
+            10,
+            12,
+            13,
+            18,
+            33
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              13,
+              17,
+              22,
+              25
+            ],
+            "blueBall": 4,
+            "score": 84.44047619,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.034,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025083",
+        "end": "2026031",
+        "actual": {
+          "issue": "2026032",
+          "date": "2026-03-24",
+          "redBalls": [
+            1,
+            3,
+            11,
+            18,
+            31,
+            33
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              10,
+              13,
+              17,
+              18,
+              25
+            ],
+            "blueBall": 4,
+            "score": 85.52827381,
+            "pairScore": 4.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.068,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025084",
+        "end": "2026032",
+        "actual": {
+          "issue": "2026033",
+          "date": "2026-03-26",
+          "redBalls": [
+            3,
+            6,
+            13,
+            21,
+            28,
+            29
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              13,
+              18,
+              22,
+              25
+            ],
+            "blueBall": 4,
+            "score": 79.40327381,
+            "pairScore": 4.533333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.121,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025085",
+        "end": "2026033",
+        "actual": {
+          "issue": "2026034",
+          "date": "2026-03-29",
+          "redBalls": [
+            1,
+            3,
+            7,
+            13,
+            22,
+            23
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              6,
+              13,
+              18,
+              28,
+              31
+            ],
+            "blueBall": 6,
+            "score": 81.648809524,
+            "pairScore": 4.8,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.116,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025086",
+        "end": "2026034",
+        "actual": {
+          "issue": "2026035",
+          "date": "2026-03-31",
+          "redBalls": [
+            2,
+            6,
+            12,
+            24,
+            25,
+            32
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              3,
+              13,
+              18,
+              22,
+              23
+            ],
+            "blueBall": 6,
+            "score": 85.337797619,
+            "pairScore": 4.8,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.077,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025087",
+        "end": "2026035",
+        "actual": {
+          "issue": "2026036",
+          "date": "2026-04-02",
+          "redBalls": [
+            6,
+            10,
+            12,
+            15,
+            22,
+            28
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              3,
+              6,
+              13,
+              18
+            ],
+            "blueBall": 2,
+            "score": 86.944940476,
+            "pairScore": 5.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.104,
+        "randomBlue": 0.075
+      },
+      {
+        "start": "2025088",
+        "end": "2026036",
+        "actual": {
+          "issue": "2026037",
+          "date": "2026-04-05",
+          "redBalls": [
+            11,
+            22,
+            27,
+            29,
+            31,
+            33
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              3,
+              6,
+              13,
+              22,
+              28
+            ],
+            "blueBall": 2,
+            "score": 86.587797619,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.074,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2025089",
+        "end": "2026037",
+        "actual": {
+          "issue": "2026038",
+          "date": "2026-04-07",
+          "redBalls": [
+            1,
+            2,
+            13,
+            23,
+            25,
+            27
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              6,
+              13,
+              22,
+              28
+            ],
+            "blueBall": 2,
+            "score": 85.389880952,
+            "pairScore": 4.4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.068,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025090",
+        "end": "2026038",
+        "actual": {
+          "issue": "2026039",
+          "date": "2026-04-09",
+          "redBalls": [
+            8,
+            17,
+            18,
+            21,
+            25,
+            30
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              13,
+              22,
+              23,
+              25
+            ],
+            "blueBall": 2,
+            "score": 88.180059524,
+            "pairScore": 5.2,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.152,
+        "randomBlue": 0.07
+      },
+      {
+        "start": "2025091",
+        "end": "2026039",
+        "actual": {
+          "issue": "2026040",
+          "date": "2026-04-12",
+          "redBalls": [
+            3,
+            4,
+            14,
+            22,
+            23,
+            33
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              6,
+              13,
+              22,
+              23,
+              25
+            ],
+            "blueBall": 5,
+            "score": 83.922619048,
+            "pairScore": 5.066666666666666,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.105,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025092",
+        "end": "2026040",
+        "actual": {
+          "issue": "2026041",
+          "date": "2026-04-14",
+          "redBalls": [
+            2,
+            8,
+            10,
+            17,
+            19,
+            24
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              13,
+              22,
+              23,
+              25,
+              33
+            ],
+            "blueBall": 5,
+            "score": 83.766369048,
+            "pairScore": 4.666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.096,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2025093",
+        "end": "2026041",
+        "actual": {
+          "issue": "2026042",
+          "date": "2026-04-16",
+          "redBalls": [
+            2,
+            7,
+            12,
+            19,
+            24,
+            31
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              13,
+              17,
+              22,
+              23,
+              25
+            ],
+            "blueBall": 5,
+            "score": 84.904761905,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.091,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025094",
+        "end": "2026042",
+        "actual": {
+          "issue": "2026043",
+          "date": "2026-04-19",
+          "redBalls": [
+            6,
+            9,
+            14,
+            16,
+            25,
+            32
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              19,
+              23,
+              24,
+              25
+            ],
+            "blueBall": 5,
+            "score": 84.056547619,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.113,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025095",
+        "end": "2026043",
+        "actual": {
+          "issue": "2026044",
+          "date": "2026-04-21",
+          "redBalls": [
+            2,
+            14,
+            17,
+            18,
+            22,
+            30
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              19,
+              22,
+              24,
+              25
+            ],
+            "blueBall": 4,
+            "score": 81.415178571,
+            "pairScore": 4.333333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.088,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025096",
+        "end": "2026044",
+        "actual": {
+          "issue": "2026045",
+          "date": "2026-04-23",
+          "redBalls": [
+            4,
+            11,
+            15,
+            17,
+            24,
+            30
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              14,
+              17,
+              22,
+              24
+            ],
+            "blueBall": 4,
+            "score": 82.956845238,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.083,
+        "randomBlue": 0.075
+      },
+      {
+        "start": "2025097",
+        "end": "2026045",
+        "actual": {
+          "issue": "2026046",
+          "date": "2026-04-26",
+          "redBalls": [
+            2,
+            9,
+            10,
+            24,
+            31,
+            33
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              17,
+              22,
+              24,
+              25,
+              30
+            ],
+            "blueBall": 10,
+            "score": 81.53422619,
+            "pairScore": 5.066666666666666,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.078,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025098",
+        "end": "2026046",
+        "actual": {
+          "issue": "2026047",
+          "date": "2026-04-28",
+          "redBalls": [
+            7,
+            16,
+            21,
+            24,
+            27,
+            30
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              17,
+              22,
+              24,
+              30,
+              31
+            ],
+            "blueBall": 16,
+            "score": 86.197916667,
+            "pairScore": 4.933333333333334,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.068,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2025099",
+        "end": "2026047",
+        "actual": {
+          "issue": "2026048",
+          "date": "2026-04-30",
+          "redBalls": [
+            9,
+            15,
+            18,
+            24,
+            28,
+            33
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              17,
+              22,
+              24,
+              25,
+              30
+            ],
+            "blueBall": 16,
+            "score": 86.242559524,
+            "pairScore": 5.2,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.135,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2025100",
+        "end": "2026048",
+        "actual": {
+          "issue": "2026049",
+          "date": "2026-05-03",
+          "redBalls": [
+            3,
+            4,
+            14,
+            15,
+            18,
+            20
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              17,
+              24,
+              30,
+              33
+            ],
+            "blueBall": 1,
+            "score": 87.072916667,
+            "pairScore": 4.733333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.108,
+        "randomBlue": 0.056
+      },
+      {
+        "start": "2025101",
+        "end": "2026049",
+        "actual": {
+          "issue": "2026050",
+          "date": "2026-05-05",
+          "redBalls": [
+            6,
+            9,
+            25,
+            27,
+            28,
+            30
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              15,
+              18,
+              24,
+              30,
+              33
+            ],
+            "blueBall": 2,
+            "score": 84.979166667,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.085,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2025102",
+        "end": "2026050",
+        "actual": {
+          "issue": "2026051",
+          "date": "2026-05-07",
+          "redBalls": [
+            9,
+            14,
+            15,
+            16,
+            29,
+            30
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              18,
+              24,
+              30,
+              33
+            ],
+            "blueBall": 16,
+            "score": 85.919642857,
+            "pairScore": 4.666666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.083,
+        "randomBlue": 0.075
+      },
+      {
+        "start": "2025103",
+        "end": "2026051",
+        "actual": {
+          "issue": "2026052",
+          "date": "2026-05-10",
+          "redBalls": [
+            1,
+            3,
+            11,
+            22,
+            26,
+            31
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              9,
+              14,
+              15,
+              18,
+              24,
+              30
+            ],
+            "blueBall": 10,
+            "score": 86.453869048,
+            "pairScore": 4.333333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.162,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2025104",
+        "end": "2026052",
+        "actual": {
+          "issue": "2026053",
+          "date": "2026-05-12",
+          "redBalls": [
+            1,
+            2,
+            3,
+            8,
+            13,
+            14
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              9,
+              14,
+              15,
+              18,
+              30
+            ],
+            "blueBall": 10,
+            "score": 85.739583333,
+            "pairScore": 4.4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.07,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025105",
+        "end": "2026053",
+        "actual": {
+          "issue": "2026054",
+          "date": "2026-05-14",
+          "redBalls": [
+            13,
+            20,
+            25,
+            29,
+            30,
+            33
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              9,
+              14,
+              15,
+              30
+            ],
+            "blueBall": 2,
+            "score": 86.568452381,
+            "pairScore": 4.266666666666667,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.114,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2025106",
+        "end": "2026054",
+        "actual": {
+          "issue": "2026055",
+          "date": "2026-05-17",
+          "redBalls": [
+            4,
+            11,
+            24,
+            25,
+            32,
+            33
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              9,
+              14,
+              25,
+              30
+            ],
+            "blueBall": 2,
+            "score": 86.461309524,
+            "pairScore": 4.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.092,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2025107",
+        "end": "2026055",
+        "actual": {
+          "issue": "2026056",
+          "date": "2026-05-19",
+          "redBalls": [
+            10,
+            19,
+            21,
+            22,
+            31,
+            33
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              14,
+              24,
+              25,
+              30,
+              33
+            ],
+            "blueBall": 2,
+            "score": 84.385416667,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.103,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025108",
+        "end": "2026056",
+        "actual": {
+          "issue": "2026057",
+          "date": "2026-05-21",
+          "redBalls": [
+            1,
+            10,
+            22,
+            24,
+            28,
+            30
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              22,
+              24,
+              25,
+              31,
+              33
+            ],
+            "blueBall": 2,
+            "score": 83.983630952,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.049
+      },
+      {
+        "start": "2025109",
+        "end": "2026057",
+        "actual": {
+          "issue": "2026058",
+          "date": "2026-05-24",
+          "redBalls": [
+            1,
+            4,
+            7,
+            21,
+            29,
+            30
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              22,
+              24,
+              25,
+              30,
+              33
+            ],
+            "blueBall": 2,
+            "score": 87.867559524,
+            "pairScore": 4.266666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.121,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025110",
+        "end": "2026058",
+        "actual": {
+          "issue": "2026059",
+          "date": "2026-05-26",
+          "redBalls": [
+            8,
+            16,
+            26,
+            28,
+            29,
+            30
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              22,
+              24,
+              30,
+              33
+            ],
+            "blueBall": 2,
+            "score": 86.504464286,
+            "pairScore": 4.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025111",
+        "end": "2026059",
+        "actual": {
+          "issue": "2026060",
+          "date": "2026-05-28",
+          "redBalls": [
+            7,
+            9,
+            10,
+            16,
+            22,
+            27
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              24,
+              28,
+              30,
+              33
+            ],
+            "blueBall": 1,
+            "score": 84.858630952,
+            "pairScore": 3.6666666666666665,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.15,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2025112",
+        "end": "2026060",
+        "actual": {
+          "issue": "2026061",
+          "date": "2026-05-31",
+          "redBalls": [
+            1,
+            4,
+            5,
+            15,
+            23,
+            28
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              9,
+              10,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 1,
+            "score": 84.211309524,
+            "pairScore": 4.8,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.098,
+        "randomBlue": 0.075
+      },
+      {
+        "start": "2025113",
+        "end": "2026061",
+        "actual": {
+          "issue": "2026062",
+          "date": "2026-06-02",
+          "redBalls": [
+            2,
+            4,
+            7,
+            14,
+            28,
+            29
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              10,
+              22,
+              28,
+              30
+            ],
+            "blueBall": 7,
+            "score": 85.947916667,
+            "pairScore": 4.466666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.084,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2025114",
+        "end": "2026062",
+        "actual": {
+          "issue": "2026063",
+          "date": "2026-06-04",
+          "redBalls": [
+            2,
+            8,
+            25,
+            28,
+            30,
+            31
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              7,
+              28,
+              29,
+              30
+            ],
+            "blueBall": 1,
+            "score": 84.992559524,
+            "pairScore": 3.8666666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.064,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2025115",
+        "end": "2026063",
+        "actual": {
+          "issue": "2026064",
+          "date": "2026-06-07",
+          "redBalls": [
+            1,
+            9,
+            15,
+            18,
+            29,
+            33
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              8,
+              28,
+              29,
+              30
+            ],
+            "blueBall": 2,
+            "score": 84.928571429,
+            "pairScore": 4.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.13,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025116",
+        "end": "2026064",
+        "actual": {
+          "issue": "2026065",
+          "date": "2026-06-09",
+          "redBalls": [
+            7,
+            8,
+            16,
+            24,
+            30,
+            32
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              4,
+              9,
+              28,
+              29
+            ],
+            "blueBall": 2,
+            "score": 85.799107143,
+            "pairScore": 4.333333333333333,
+            "red": 0,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.067
+      },
+      {
+        "start": "2025117",
+        "end": "2026065",
+        "actual": {
+          "issue": "2026066",
+          "date": "2026-06-11",
+          "redBalls": [
+            5,
+            11,
+            21,
+            23,
+            24,
+            29
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              4,
+              28,
+              29,
+              30
+            ],
+            "blueBall": 2,
+            "score": 86.438988095,
+            "pairScore": 4.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.112,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2025118",
+        "end": "2026066",
+        "actual": {
+          "issue": "2026067",
+          "date": "2026-06-14",
+          "redBalls": [
+            4,
+            19,
+            27,
+            29,
+            30,
+            32
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              8,
+              24,
+              28,
+              29,
+              30
+            ],
+            "blueBall": 2,
+            "score": 87.108630952,
+            "pairScore": 4.4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.103,
+        "randomBlue": 0.07
+      },
+      {
+        "start": "2025119",
+        "end": "2026067",
+        "actual": {
+          "issue": "2026068",
+          "date": "2026-06-16",
+          "redBalls": [
+            3,
+            5,
+            16,
+            18,
+            29,
+            32
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              8,
+              24,
+              29,
+              30,
+              32
+            ],
+            "blueBall": 2,
+            "score": 85.144345238,
+            "pairScore": 4.066666666666666,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.145,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025120",
+        "end": "2026068",
+        "actual": {
+          "issue": "2026069",
+          "date": "2026-06-18",
+          "redBalls": [
+            12,
+            14,
+            16,
+            17,
+            18,
+            32
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              16,
+              24,
+              29,
+              30,
+              32
+            ],
+            "blueBall": 2,
+            "score": 83.678571429,
+            "pairScore": 3.6666666666666665,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025121",
+        "end": "2026069",
+        "actual": {
+          "issue": "2026070",
+          "date": "2026-06-21",
+          "redBalls": [
+            3,
+            6,
+            8,
+            14,
+            26,
+            27
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              16,
+              18,
+              24,
+              29,
+              30,
+              32
+            ],
+            "blueBall": 2,
+            "score": 85.370535714,
+            "pairScore": 4,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.051
+      },
+      {
+        "start": "2025122",
+        "end": "2026070",
+        "actual": {
+          "issue": "2026071",
+          "date": "2026-06-23",
+          "redBalls": [
+            3,
+            8,
+            19,
+            25,
+            31,
+            33
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              16,
+              18,
+              29,
+              30,
+              32
+            ],
+            "blueBall": 8,
+            "score": 80.761904762,
+            "pairScore": 4.333333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.075,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025123",
+        "end": "2026071",
+        "actual": {
+          "issue": "2026072",
+          "date": "2026-06-25",
+          "redBalls": [
+            7,
+            8,
+            12,
+            15,
+            17,
+            21
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              18,
+              29,
+              30,
+              32
+            ],
+            "blueBall": 8,
+            "score": 82.50297619,
+            "pairScore": 4.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025124",
+        "end": "2026072",
+        "actual": {
+          "issue": "2026073",
+          "date": "2026-06-28",
+          "redBalls": [
+            9,
+            10,
+            13,
+            16,
+            19,
+            21
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              14,
+              16,
+              18,
+              32
+            ],
+            "blueBall": 8,
+            "score": 81.141369048,
+            "pairScore": 4.333333333333333,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.132,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2025125",
+        "end": "2026073",
+        "actual": {
+          "issue": "2026074",
+          "date": "2026-06-30",
+          "redBalls": [
+            2,
+            23,
+            24,
+            26,
+            28,
+            32
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              14,
+              16,
+              19,
+              21
+            ],
+            "blueBall": 8,
+            "score": 79.5625,
+            "pairScore": 2.933333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.093,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025126",
+        "end": "2026074",
+        "actual": {
+          "issue": "2026075",
+          "date": "2026-07-02",
+          "redBalls": [
+            8,
+            12,
+            18,
+            21,
+            24,
+            30
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              3,
+              8,
+              19,
+              28,
+              32
+            ],
+            "blueBall": 8,
+            "score": 77.81547619,
+            "pairScore": 3.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.143,
+        "randomBlue": 0.072
+      },
+      {
+        "start": "2025127",
+        "end": "2026075",
+        "actual": {
+          "issue": "2026076",
+          "date": "2026-07-05",
+          "redBalls": [
+            1,
+            3,
+            19,
+            20,
+            24,
+            25
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              8,
+              18,
+              19,
+              21,
+              24,
+              30
+            ],
+            "blueBall": 1,
+            "score": 80.828869048,
+            "pairScore": 3.933333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.079,
+        "randomBlue": 0.058
+      },
+      {
+        "start": "2025128",
+        "end": "2026076",
+        "actual": {
+          "issue": "2026077",
+          "date": "2026-07-07",
+          "redBalls": [
+            1,
+            4,
+            5,
+            14,
+            18,
+            25
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              3,
+              8,
+              19,
+              21,
+              24,
+              30
+            ],
+            "blueBall": 1,
+            "score": 82.636904762,
+            "pairScore": 4,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2025129",
+        "end": "2026077",
+        "actual": {
+          "issue": "2026078",
+          "date": "2026-07-09",
+          "redBalls": [
+            7,
+            11,
+            14,
+            16,
+            27,
+            28
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              8,
+              18,
+              19,
+              24,
+              25
+            ],
+            "blueBall": 4,
+            "score": 84.498511905,
+            "pairScore": 3.6,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.073,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025130",
+        "end": "2026078",
+        "actual": {
+          "issue": "2026079",
+          "date": "2026-07-12",
+          "redBalls": [
+            1,
+            11,
+            17,
+            22,
+            24,
+            29
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              8,
+              14,
+              18,
+              24,
+              25
+            ],
+            "blueBall": 4,
+            "score": 84.342261905,
+            "pairScore": 4.066666666666666,
+            "red": 2,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.107,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025131",
+        "end": "2026079",
+        "actual": {
+          "issue": "2026080",
+          "date": "2026-07-14",
+          "redBalls": [
+            4,
+            5,
+            11,
+            19,
+            27,
+            32
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              3,
+              14,
+              18,
+              24,
+              25
+            ],
+            "blueBall": 4,
+            "score": 84.302083333,
+            "pairScore": 4.8,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.073,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2025132",
+        "end": "2026080",
+        "actual": {
+          "issue": "2026081",
+          "date": "2026-07-16",
+          "redBalls": [
+            6,
+            10,
+            12,
+            15,
+            24,
+            27
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              11,
+              19,
+              24,
+              25,
+              27
+            ],
+            "blueBall": 4,
+            "score": 81.282738095,
+            "pairScore": 3.1333333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.102,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025133",
+        "end": "2026081",
+        "actual": {
+          "issue": "2026082",
+          "date": "2026-07-19",
+          "redBalls": [
+            5,
+            7,
+            10,
+            14,
+            21,
+            28
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              4,
+              11,
+              14,
+              24,
+              27
+            ],
+            "blueBall": 4,
+            "score": 81.818452381,
+            "pairScore": 3.4,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.094,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025134",
+        "end": "2026082",
+        "actual": {
+          "issue": "2026083",
+          "date": "2026-07-21",
+          "redBalls": [
+            7,
+            14,
+            15,
+            23,
+            28,
+            33
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              10,
+              14,
+              24,
+              27,
+              28
+            ],
+            "blueBall": 4,
+            "score": 82.276785714,
+            "pairScore": 3.6,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.102,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2025135",
+        "end": "2026083",
+        "actual": {
+          "issue": "2026084",
+          "date": "2026-07-23",
+          "redBalls": [
+            1,
+            5,
+            6,
+            10,
+            12,
+            16
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              7,
+              10,
+              14,
+              24,
+              27,
+              28
+            ],
+            "blueBall": 4,
+            "score": 84.375,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.056,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2025136",
+        "end": "2026084",
+        "actual": {
+          "issue": "2026085",
+          "date": "2026-07-26",
+          "redBalls": [
+            6,
+            9,
+            13,
+            17,
+            24,
+            28
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              7,
+              10,
+              14,
+              24,
+              28
+            ],
+            "blueBall": 4,
+            "score": 82.328869048,
+            "pairScore": 4.133333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.075,
+        "randomBlue": 0.056
+      },
+      {
+        "start": "2025137",
+        "end": "2026085",
+        "actual": {
+          "issue": "2026086",
+          "date": "2026-07-28",
+          "redBalls": [
+            2,
+            5,
+            14,
+            25,
+            30,
+            32
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              7,
+              10,
+              14,
+              24,
+              28
+            ],
+            "blueBall": 4,
+            "score": 84.382440476,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.149,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025138",
+        "end": "2026086",
+        "actual": {
+          "issue": "2026087",
+          "date": "2026-07-30",
+          "redBalls": [
+            4,
+            6,
+            10,
+            18,
+            23,
+            31
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              7,
+              10,
+              14,
+              24,
+              28
+            ],
+            "blueBall": 4,
+            "score": 85.163690476,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.062,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025139",
+        "end": "2026087",
+        "actual": {
+          "issue": "2026088",
+          "date": "2026-08-02",
+          "redBalls": [
+            6,
+            7,
+            11,
+            18,
+            22,
+            33
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              10,
+              14,
+              24,
+              28
+            ],
+            "blueBall": 5,
+            "score": 84.635416667,
+            "pairScore": 3.8666666666666667,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.08,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2025140",
+        "end": "2026088",
+        "actual": {
+          "issue": "2026089",
+          "date": "2026-08-04",
+          "redBalls": [
+            5,
+            18,
+            23,
+            24,
+            27,
+            33
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              10,
+              18,
+              24,
+              28
+            ],
+            "blueBall": 5,
+            "score": 83.227678571,
+            "pairScore": 3.8,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.079,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2025141",
+        "end": "2026089",
+        "actual": {
+          "issue": "2026090",
+          "date": "2026-08-06",
+          "redBalls": [
+            2,
+            4,
+            15,
+            23,
+            25,
+            27
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              18,
+              23,
+              24,
+              33
+            ],
+            "blueBall": 5,
+            "score": 84.943452381,
+            "pairScore": 3.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.039,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2025142",
+        "end": "2026090",
+        "actual": {
+          "issue": "2026091",
+          "date": "2026-08-09",
+          "redBalls": [
+            2,
+            13,
+            14,
+            16,
+            20,
+            24
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              18,
+              23,
+              25,
+              27
+            ],
+            "blueBall": 5,
+            "score": 82.241071429,
+            "pairScore": 3.3333333333333335,
+            "red": 0,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.119,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025143",
+        "end": "2026091",
+        "actual": {
+          "issue": "2026092",
+          "date": "2026-08-11",
+          "redBalls": [
+            9,
+            11,
+            12,
+            25,
+            30,
+            33
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              6,
+              18,
+              23,
+              24,
+              27
+            ],
+            "blueBall": 5,
+            "score": 84.168154762,
+            "pairScore": 3.8,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.101,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025144",
+        "end": "2026092",
+        "actual": {
+          "issue": "2026093",
+          "date": "2026-08-13",
+          "redBalls": [
+            5,
+            8,
+            15,
+            20,
+            21,
+            24
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              18,
+              24,
+              25,
+              27,
+              33
+            ],
+            "blueBall": 5,
+            "score": 82.985119048,
+            "pairScore": 3.8666666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.065,
+        "randomBlue": 0.076
+      },
+      {
+        "start": "2025145",
+        "end": "2026093",
+        "actual": {
+          "issue": "2026094",
+          "date": "2026-08-16",
+          "redBalls": [
+            6,
+            13,
+            15,
+            17,
+            24,
+            25
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              5,
+              15,
+              24,
+              25,
+              33
+            ],
+            "blueBall": 5,
+            "score": 83.141369048,
+            "pairScore": 3.6666666666666665,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.086,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2025146",
+        "end": "2026094",
+        "actual": {
+          "issue": "2026095",
+          "date": "2026-08-18",
+          "redBalls": [
+            4,
+            6,
+            14,
+            21,
+            22,
+            33
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              6,
+              13,
+              15,
+              24,
+              25
+            ],
+            "blueBall": 5,
+            "score": 84.436011905,
+            "pairScore": 5.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.115,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2025147",
+        "end": "2026095",
+        "actual": {
+          "issue": "2026096",
+          "date": "2026-08-20",
+          "redBalls": [
+            1,
+            4,
+            16,
+            22,
+            26,
+            31
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              14,
+              15,
+              24,
+              25,
+              33
+            ],
+            "blueBall": 5,
+            "score": 86.607142857,
+            "pairScore": 3.933333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.086,
+        "randomBlue": 0.045
+      },
+      {
+        "start": "2025148",
+        "end": "2026096",
+        "actual": {
+          "issue": "2026097",
+          "date": "2026-08-23",
+          "redBalls": [
+            5,
+            16,
+            24,
+            26,
+            29,
+            30
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              6,
+              22,
+              24,
+              25,
+              33
+            ],
+            "blueBall": 4,
+            "score": 86.369047619,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.076,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2025149",
+        "end": "2026097",
+        "actual": {
+          "issue": "2026098",
+          "date": "2026-08-25",
+          "redBalls": [
+            8,
+            16,
+            18,
+            22,
+            25,
+            26
+          ],
+          "blueBall": 7
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              5,
+              6,
+              16,
+              22,
+              24
+            ],
+            "blueBall": 4,
+            "score": 83.592261905,
+            "pairScore": 3.533333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.084,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2025150",
+        "end": "2026098",
+        "actual": {
+          "issue": "2026099",
+          "date": "2026-08-27",
+          "redBalls": [
+            1,
+            12,
+            14,
+            18,
+            30,
+            31
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              6,
+              16,
+              22,
+              24,
+              25
+            ],
+            "blueBall": 4,
+            "score": 86.931547619,
+            "pairScore": 3.6666666666666665,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.063,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2025151",
+        "end": "2026099",
+        "actual": {
+          "issue": "2026100",
+          "date": "2026-08-30",
+          "redBalls": [
+            3,
+            4,
+            9,
+            13,
+            22,
+            31
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              14,
+              16,
+              18,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 2,
+            "score": 85.638392857,
+            "pairScore": 4.733333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.075,
+        "randomBlue": 0.064
+      },
+      {
+        "start": "2026001",
+        "end": "2026100",
+        "actual": {
+          "issue": "2026101",
+          "date": "2026-09-01",
+          "redBalls": [
+            5,
+            6,
+            8,
+            9,
+            24,
+            25
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              16,
+              18,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 4,
+            "score": 85.922619048,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.083,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2026002",
+        "end": "2026101",
+        "actual": {
+          "issue": "2026102",
+          "date": "2026-09-03",
+          "redBalls": [
+            3,
+            4,
+            10,
+            13,
+            16,
+            25
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              16,
+              18,
+              22,
+              24,
+              25,
+              30
+            ],
+            "blueBall": 2,
+            "score": 86.6875,
+            "pairScore": 4.666666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.125,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2026003",
+        "end": "2026102",
+        "actual": {
+          "issue": "2026103",
+          "date": "2026-09-06",
+          "redBalls": [
+            4,
+            11,
+            20,
+            27,
+            28,
+            30
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              13,
+              16,
+              18,
+              22,
+              25
+            ],
+            "blueBall": 4,
+            "score": 86.623511905,
+            "pairScore": 3.8,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.117,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2026004",
+        "end": "2026103",
+        "actual": {
+          "issue": "2026104",
+          "date": "2026-09-08",
+          "redBalls": [
+            11,
+            12,
+            13,
+            19,
+            20,
+            31
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              9,
+              13,
+              24,
+              25,
+              30
+            ],
+            "blueBall": 4,
+            "score": 86.431547619,
+            "pairScore": 4.866666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.103,
+        "randomBlue": 0.072
+      },
+      {
+        "start": "2026005",
+        "end": "2026104",
+        "actual": {
+          "issue": "2026105",
+          "date": "2026-09-10",
+          "redBalls": [
+            2,
+            4,
+            13,
+            14,
+            15,
+            30
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              9,
+              13,
+              24,
+              25,
+              31
+            ],
+            "blueBall": 4,
+            "score": 85.114583333,
+            "pairScore": 4,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.063,
+        "randomBlue": 0.049
+      },
+      {
+        "start": "2026006",
+        "end": "2026105",
+        "actual": {
+          "issue": "2026106",
+          "date": "2026-09-13",
+          "redBalls": [
+            6,
+            11,
+            13,
+            14,
+            22,
+            30
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              13,
+              16,
+              24,
+              25,
+              30
+            ],
+            "blueBall": 9,
+            "score": 84.806547619,
+            "pairScore": 4.933333333333334,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.077,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2026007",
+        "end": "2026106",
+        "actual": {
+          "issue": "2026107",
+          "date": "2026-09-15",
+          "redBalls": [
+            1,
+            5,
+            9,
+            17,
+            24,
+            33
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              11,
+              13,
+              14,
+              25,
+              30
+            ],
+            "blueBall": 9,
+            "score": 84.806547619,
+            "pairScore": 4.866666666666666,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.098,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2026008",
+        "end": "2026107",
+        "actual": {
+          "issue": "2026108",
+          "date": "2026-09-17",
+          "redBalls": [
+            6,
+            11,
+            13,
+            14,
+            20,
+            28
+          ],
+          "blueBall": 16
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              13,
+              14,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 4,
+            "score": 86.882440476,
+            "pairScore": 4.666666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.134,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2026009",
+        "end": "2026108",
+        "actual": {
+          "issue": "2026109",
+          "date": "2026-09-20",
+          "redBalls": [
+            9,
+            12,
+            15,
+            26,
+            30,
+            33
+          ],
+          "blueBall": 6
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              6,
+              11,
+              13,
+              14,
+              30
+            ],
+            "blueBall": 4,
+            "score": 87.172619048,
+            "pairScore": 4.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.094,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2026010",
+        "end": "2026109",
+        "actual": {
+          "issue": "2026110",
+          "date": "2026-09-22",
+          "redBalls": [
+            2,
+            5,
+            16,
+            19,
+            26,
+            32
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              6,
+              9,
+              13,
+              14,
+              30
+            ],
+            "blueBall": 4,
+            "score": 86.525297619,
+            "pairScore": 4.533333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.096,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2026011",
+        "end": "2026110",
+        "actual": {
+          "issue": "2026111",
+          "date": "2026-09-24",
+          "redBalls": [
+            6,
+            7,
+            14,
+            22,
+            31,
+            32
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              11,
+              13,
+              14,
+              30
+            ],
+            "blueBall": 4,
+            "score": 84.092261905,
+            "pairScore": 3.533333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.117,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2026012",
+        "end": "2026111",
+        "actual": {
+          "issue": "2026112",
+          "date": "2026-09-27",
+          "redBalls": [
+            1,
+            4,
+            11,
+            12,
+            17,
+            29
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              9,
+              13,
+              14,
+              30
+            ],
+            "blueBall": 4,
+            "score": 81.44047619,
+            "pairScore": 3.8666666666666667,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.085,
+        "randomBlue": 0.053
+      },
+      {
+        "start": "2026013",
+        "end": "2026112",
+        "actual": {
+          "issue": "2026113",
+          "date": "2026-09-29",
+          "redBalls": [
+            3,
+            4,
+            20,
+            24,
+            29,
+            30
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              11,
+              12,
+              13,
+              14,
+              30
+            ],
+            "blueBall": 5,
+            "score": 79.635416667,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2026014",
+        "end": "2026113",
+        "actual": {
+          "issue": "2026114",
+          "date": "2026-10-06",
+          "redBalls": [
+            7,
+            18,
+            23,
+            24,
+            29,
+            31
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              12,
+              14,
+              24,
+              29,
+              30
+            ],
+            "blueBall": 11,
+            "score": 79.59375,
+            "pairScore": 4.266666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.129,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2026015",
+        "end": "2026114",
+        "actual": {
+          "issue": "2026115",
+          "date": "2026-10-08",
+          "redBalls": [
+            4,
+            13,
+            14,
+            18,
+            22,
+            24
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              14,
+              24,
+              29,
+              30,
+              31
+            ],
+            "blueBall": 11,
+            "score": 82.71875,
+            "pairScore": 4.4,
+            "red": 3,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.121,
+        "randomBlue": 0.056
+      },
+      {
+        "start": "2026016",
+        "end": "2026115",
+        "actual": {
+          "issue": "2026116",
+          "date": "2026-10-11",
+          "redBalls": [
+            10,
+            19,
+            24,
+            27,
+            28,
+            33
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              14,
+              22,
+              24,
+              29,
+              30
+            ],
+            "blueBall": 11,
+            "score": 86.619047619,
+            "pairScore": 5.266666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.113,
+        "randomBlue": 0.054
+      },
+      {
+        "start": "2026017",
+        "end": "2026116",
+        "actual": {
+          "issue": "2026117",
+          "date": "2026-10-13",
+          "redBalls": [
+            4,
+            11,
+            14,
+            22,
+            26,
+            27
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              13,
+              14,
+              24,
+              29,
+              30
+            ],
+            "blueBall": 11,
+            "score": 84.319940476,
+            "pairScore": 5.266666666666667,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.058,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2026018",
+        "end": "2026117",
+        "actual": {
+          "issue": "2026118",
+          "date": "2026-10-15",
+          "redBalls": [
+            5,
+            21,
+            22,
+            23,
+            28,
+            31
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              14,
+              22,
+              24,
+              29,
+              30
+            ],
+            "blueBall": 4,
+            "score": 86.766369048,
+            "pairScore": 5.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.103,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2026019",
+        "end": "2026118",
+        "actual": {
+          "issue": "2026119",
+          "date": "2026-10-18",
+          "redBalls": [
+            12,
+            22,
+            23,
+            25,
+            27,
+            30
+          ],
+          "blueBall": 4
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              14,
+              22,
+              24,
+              28,
+              31
+            ],
+            "blueBall": 4,
+            "score": 87.114583333,
+            "pairScore": 4.666666666666667,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.047,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2026020",
+        "end": "2026119",
+        "actual": {
+          "issue": "2026120",
+          "date": "2026-10-20",
+          "redBalls": [
+            13,
+            14,
+            16,
+            18,
+            20,
+            31
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              14,
+              22,
+              24,
+              28,
+              30
+            ],
+            "blueBall": 4,
+            "score": 88.897321429,
+            "pairScore": 5.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.107,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2026021",
+        "end": "2026120",
+        "actual": {
+          "issue": "2026121",
+          "date": "2026-10-22",
+          "redBalls": [
+            2,
+            7,
+            20,
+            24,
+            26,
+            30
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              14,
+              22,
+              24,
+              27,
+              28,
+              31
+            ],
+            "blueBall": 4,
+            "score": 85.660714286,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.107,
+        "randomBlue": 0.049
+      },
+      {
+        "start": "2026022",
+        "end": "2026121",
+        "actual": {
+          "issue": "2026122",
+          "date": "2026-10-25",
+          "redBalls": [
+            1,
+            2,
+            4,
+            17,
+            19,
+            30
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              14,
+              22,
+              23,
+              24,
+              30,
+              31
+            ],
+            "blueBall": 4,
+            "score": 86.428571429,
+            "pairScore": 4.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.108,
+        "randomBlue": 0.052
+      },
+      {
+        "start": "2026023",
+        "end": "2026122",
+        "actual": {
+          "issue": "2026123",
+          "date": "2026-10-27",
+          "redBalls": [
+            4,
+            5,
+            20,
+            21,
+            26,
+            30
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              14,
+              22,
+              24,
+              30,
+              31
+            ],
+            "blueBall": 4,
+            "score": 84.333333333,
+            "pairScore": 4.933333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.106,
+        "randomBlue": 0.057
+      },
+      {
+        "start": "2026024",
+        "end": "2026123",
+        "actual": {
+          "issue": "2026124",
+          "date": "2026-10-29",
+          "redBalls": [
+            3,
+            11,
+            17,
+            22,
+            23,
+            29
+          ],
+          "blueBall": 9
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              20,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 4,
+            "score": 83.87797619,
+            "pairScore": 4.8,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.085,
+        "randomBlue": 0.069
+      },
+      {
+        "start": "2026025",
+        "end": "2026124",
+        "actual": {
+          "issue": "2026125",
+          "date": "2026-11-01",
+          "redBalls": [
+            4,
+            6,
+            10,
+            15,
+            26,
+            27
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              20,
+              22,
+              24,
+              30
+            ],
+            "blueBall": 3,
+            "score": 82.583333333,
+            "pairScore": 4.8,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.102,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2026026",
+        "end": "2026125",
+        "actual": {
+          "issue": "2026126",
+          "date": "2026-11-03",
+          "redBalls": [
+            9,
+            10,
+            13,
+            22,
+            29,
+            32
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              4,
+              22,
+              24,
+              26,
+              30
+            ],
+            "blueBall": 11,
+            "score": 82.610119048,
+            "pairScore": 4.866666666666666,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.115,
+        "randomBlue": 0.071
+      },
+      {
+        "start": "2026027",
+        "end": "2026126",
+        "actual": {
+          "issue": "2026127",
+          "date": "2026-11-05",
+          "redBalls": [
+            13,
+            14,
+            19,
+            25,
+            29,
+            32
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              10,
+              22,
+              26,
+              29,
+              30
+            ],
+            "blueBall": 12,
+            "score": 84.886904762,
+            "pairScore": 4.066666666666666,
+            "red": 1,
+            "blue": 1
+          }
+        ],
+        "randomRed": 1.054,
+        "randomBlue": 0.063
+      },
+      {
+        "start": "2026028",
+        "end": "2026127",
+        "actual": {
+          "issue": "2026128",
+          "date": "2026-11-08",
+          "redBalls": [
+            5,
+            6,
+            10,
+            25,
+            27,
+            30
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              4,
+              10,
+              13,
+              22,
+              29,
+              30
+            ],
+            "blueBall": 12,
+            "score": 85.4375,
+            "pairScore": 4.333333333333333,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.081,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2026029",
+        "end": "2026128",
+        "actual": {
+          "issue": "2026129",
+          "date": "2026-11-10",
+          "redBalls": [
+            3,
+            9,
+            16,
+            20,
+            25,
+            30
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              10,
+              13,
+              22,
+              25,
+              27,
+              29
+            ],
+            "blueBall": 12,
+            "score": 84.769345238,
+            "pairScore": 3.466666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.077,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2026030",
+        "end": "2026129",
+        "actual": {
+          "issue": "2026130",
+          "date": "2026-11-12",
+          "redBalls": [
+            1,
+            2,
+            6,
+            16,
+            20,
+            28
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              10,
+              13,
+              22,
+              25,
+              27,
+              30
+            ],
+            "blueBall": 12,
+            "score": 85.126488095,
+            "pairScore": 4.2,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.095,
+        "randomBlue": 0.065
+      },
+      {
+        "start": "2026031",
+        "end": "2026130",
+        "actual": {
+          "issue": "2026131",
+          "date": "2026-11-15",
+          "redBalls": [
+            1,
+            10,
+            19,
+            26,
+            31,
+            33
+          ],
+          "blueBall": 15
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              6,
+              10,
+              13,
+              16,
+              25,
+              30
+            ],
+            "blueBall": 12,
+            "score": 82.953869048,
+            "pairScore": 4.4,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.088,
+        "randomBlue": 0.062
+      },
+      {
+        "start": "2026032",
+        "end": "2026131",
+        "actual": {
+          "issue": "2026132",
+          "date": "2026-11-17",
+          "redBalls": [
+            5,
+            9,
+            13,
+            17,
+            18,
+            21
+          ],
+          "blueBall": 11
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              6,
+              10,
+              16,
+              25,
+              30
+            ],
+            "blueBall": 2,
+            "score": 83.05952381,
+            "pairScore": 4,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.076,
+        "randomBlue": 0.06
+      },
+      {
+        "start": "2026033",
+        "end": "2026132",
+        "actual": {
+          "issue": "2026133",
+          "date": "2026-11-19",
+          "redBalls": [
+            7,
+            10,
+            11,
+            14,
+            21,
+            26
+          ],
+          "blueBall": 13
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              6,
+              10,
+              16,
+              25,
+              30
+            ],
+            "blueBall": 11,
+            "score": 83.727678571,
+            "pairScore": 4.2,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.087,
+        "randomBlue": 0.066
+      },
+      {
+        "start": "2026034",
+        "end": "2026133",
+        "actual": {
+          "issue": "2026134",
+          "date": "2026-11-22",
+          "redBalls": [
+            4,
+            5,
+            10,
+            17,
+            21,
+            32
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              10,
+              16,
+              20,
+              26,
+              30
+            ],
+            "blueBall": 11,
+            "score": 80.453869048,
+            "pairScore": 3.466666666666667,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.127,
+        "randomBlue": 0.061
+      },
+      {
+        "start": "2026035",
+        "end": "2026134",
+        "actual": {
+          "issue": "2026135",
+          "date": "2026-11-24",
+          "redBalls": [
+            2,
+            10,
+            16,
+            22,
+            26,
+            30
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              5,
+              10,
+              17,
+              21,
+              26
+            ],
+            "blueBall": 11,
+            "score": 81.525297619,
+            "pairScore": 3.2,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.03,
+        "randomBlue": 0.074
+      },
+      {
+        "start": "2026036",
+        "end": "2026135",
+        "actual": {
+          "issue": "2026136",
+          "date": "2026-11-26",
+          "redBalls": [
+            9,
+            11,
+            22,
+            27,
+            30,
+            33
+          ],
+          "blueBall": 5
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              10,
+              17,
+              21,
+              26,
+              30
+            ],
+            "blueBall": 11,
+            "score": 83.339285714,
+            "pairScore": 3.7333333333333334,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.084,
+        "randomBlue": 0.059
+      },
+      {
+        "start": "2026037",
+        "end": "2026136",
+        "actual": {
+          "issue": "2026137",
+          "date": "2026-11-29",
+          "redBalls": [
+            2,
+            7,
+            9,
+            12,
+            18,
+            29
+          ],
+          "blueBall": 12
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              5,
+              9,
+              10,
+              21,
+              22,
+              30
+            ],
+            "blueBall": 11,
+            "score": 85.482142857,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.052,
+        "randomBlue": 0.08
+      },
+      {
+        "start": "2026038",
+        "end": "2026137",
+        "actual": {
+          "issue": "2026138",
+          "date": "2026-12-01",
+          "redBalls": [
+            2,
+            14,
+            19,
+            21,
+            24,
+            27
+          ],
+          "blueBall": 10
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              10,
+              22,
+              26,
+              30
+            ],
+            "blueBall": 5,
+            "score": 85.24702381,
+            "pairScore": 4.133333333333333,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.078,
+        "randomBlue": 0.051
+      },
+      {
+        "start": "2026039",
+        "end": "2026138",
+        "actual": {
+          "issue": "2026139",
+          "date": "2026-12-03",
+          "redBalls": [
+            2,
+            8,
+            15,
+            16,
+            23,
+            32
+          ],
+          "blueBall": 3
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              10,
+              22,
+              27,
+              30
+            ],
+            "blueBall": 5,
+            "score": 87.450892857,
+            "pairScore": 4.2,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.083,
+        "randomBlue": 0.068
+      },
+      {
+        "start": "2026040",
+        "end": "2026139",
+        "actual": {
+          "issue": "2026140",
+          "date": "2026-12-06",
+          "redBalls": [
+            1,
+            6,
+            7,
+            10,
+            12,
+            18
+          ],
+          "blueBall": 2
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              16,
+              22,
+              27,
+              30
+            ],
+            "blueBall": 5,
+            "score": 87.05952381,
+            "pairScore": 4.466666666666667,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.097,
+        "randomBlue": 0.07
+      },
+      {
+        "start": "2026041",
+        "end": "2026140",
+        "actual": {
+          "issue": "2026141",
+          "date": "2026-12-08",
+          "redBalls": [
+            10,
+            15,
+            20,
+            28,
+            32,
+            33
+          ],
+          "blueBall": 1
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              9,
+              10,
+              18,
+              27,
+              30
+            ],
+            "blueBall": 2,
+            "score": 81.385416667,
+            "pairScore": 3.6,
+            "red": 1,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.088,
+        "randomBlue": 0.055
+      },
+      {
+        "start": "2026042",
+        "end": "2026141",
+        "actual": {
+          "issue": "2026142",
+          "date": "2026-12-10",
+          "redBalls": [
+            1,
+            3,
+            5,
+            15,
+            21,
+            22
+          ],
+          "blueBall": 8
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              2,
+              7,
+              10,
+              16,
+              18,
+              32
+            ],
+            "blueBall": 2,
+            "score": 81.193452381,
+            "pairScore": 3.533333333333333,
+            "red": 0,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.097,
+        "randomBlue": 0.075
+      },
+      {
+        "start": "2026043",
+        "end": "2026142",
+        "actual": {
+          "issue": "2026143",
+          "date": "2026-12-13",
+          "redBalls": [
+            7,
+            15,
+            17,
+            21,
+            27,
+            30
+          ],
+          "blueBall": 14
+        },
+        "tickets": [
+          {
+            "redBalls": [
+              1,
+              2,
+              10,
+              15,
+              16,
+              21
+            ],
+            "blueBall": 2,
+            "score": 82.733630952,
+            "pairScore": 3.0666666666666664,
+            "red": 2,
+            "blue": 0
+          }
+        ],
+        "randomRed": 1.17,
+        "randomBlue": 0.053
+      }
+    ],
+    "delta": 0.11207000000000011,
+    "low": 0.97,
+    "high": 1.21,
+    "se": 0.0019315916095660945
+  },
+  "config": {
+    "strategy": "M03",
+    "window": 100,
+    "options": {
+      "short": 5,
+      "middle": 15,
+      "reverse": false,
+      "weights": {
+        "M01": 1,
+        "M02": 1,
+        "M03": 1,
+        "M04": 1,
+        "M06": 1,
+        "M07": 1
+      },
+      "pair": 1,
+      "min": 21,
+      "max": 183,
+      "spanMin": 5,
+      "spanMax": 32,
+      "odd": -1,
+      "zones": "",
+      "include": "",
+      "exclude": "",
+      "blues": ""
+    },
+    "mode": "rolling",
+    "count": 1,
+    "start": "2025095",
+    "end": "2026143",
+    "seed": "ssq-2026",
+    "repeats": 1000,
+    "split": "最终测试"
+  },
+  "hash": "0dbe08fc242b5eb8d224efa689c72fc4bfe7f3b7ea47f19a19271a00936b61e7",
+  "skipped": 0,
+  "low": 0.97,
+  "high": 1.21,
+  "p": 0.03546846092981427,
+  "effect": 0.11409090909090924
+}

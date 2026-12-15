@@ -1,0 +1,1630 @@
+{
+  "selection": {
+    "protocol": "walk-forward-v1",
+    "engine": "3.0.0",
+    "rng": "sha256-counter-be-v1",
+    "grid": {
+      "methods": [
+        "M01",
+        "M02",
+        "M03",
+        "M04",
+        "M05",
+        "M06",
+        "M07",
+        "M08"
+      ],
+      "windows": [
+        30,
+        60,
+        100
+      ],
+      "shorts": [
+        5
+      ],
+      "folds": 4,
+      "size": 100,
+      "horizon": 200,
+      "repeats": 1000,
+      "seed": "ssq-2026",
+      "mode": "history"
+    },
+    "ranking": [
+      {
+        "candidate": {
+          "strategy": "M03",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 109,
+            "blue": 6,
+            "mean": 1.09
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 108,
+            "blue": 4,
+            "mean": 1.08
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 111,
+            "blue": 6,
+            "mean": 1.11
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 128,
+            "blue": 10,
+            "mean": 1.28
+          }
+        ],
+        "mean": 1.14,
+        "sd": 0.09416297927883686,
+        "blue": 0.065,
+        "worst": 1.08,
+        "raw": 0.13528482271130016,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M03",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 106,
+            "blue": 6,
+            "mean": 1.06
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 107,
+            "blue": 1,
+            "mean": 1.07
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 104,
+            "blue": 4,
+            "mean": 1.04
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 132,
+            "blue": 12,
+            "mean": 1.32
+          }
+        ],
+        "mean": 1.1225,
+        "sd": 0.1322560647632715,
+        "blue": 0.0575,
+        "worst": 1.04,
+        "raw": 0.24153421421585627,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M03",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 98,
+            "blue": 6,
+            "mean": 0.98
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 109,
+            "blue": 6,
+            "mean": 1.09
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 103,
+            "blue": 5,
+            "mean": 1.03
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 135,
+            "blue": 13,
+            "mean": 1.35
+          }
+        ],
+        "mean": 1.1125,
+        "sd": 0.16459546368799682,
+        "blue": 0.075,
+        "worst": 0.98,
+        "raw": 0.31845901501331536,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M04",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 102,
+            "blue": 6,
+            "mean": 1.02
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 100,
+            "blue": 7,
+            "mean": 1
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 6,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 131,
+            "blue": 8,
+            "mean": 1.31
+          }
+        ],
+        "mean": 1.1025,
+        "sd": 0.142448821218944,
+        "blue": 0.0675,
+        "worst": 1,
+        "raw": 0.40430436273825315,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M04",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 102,
+            "blue": 6,
+            "mean": 1.02
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 100,
+            "blue": 7,
+            "mean": 1
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 6,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 131,
+            "blue": 8,
+            "mean": 1.31
+          }
+        ],
+        "mean": 1.1025,
+        "sd": 0.142448821218944,
+        "blue": 0.0675,
+        "worst": 1,
+        "raw": 0.40430436273825315,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M04",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 102,
+            "blue": 6,
+            "mean": 1.02
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 100,
+            "blue": 7,
+            "mean": 1
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 6,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 131,
+            "blue": 8,
+            "mean": 1.31
+          }
+        ],
+        "mean": 1.1025,
+        "sd": 0.142448821218944,
+        "blue": 0.0675,
+        "worst": 1,
+        "raw": 0.40430436273825315,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M06",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 114,
+            "blue": 6,
+            "mean": 1.14
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 98,
+            "blue": 4,
+            "mean": 0.98
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 116,
+            "blue": 7,
+            "mean": 1.16
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 113,
+            "blue": 7,
+            "mean": 1.13
+          }
+        ],
+        "mean": 1.1025,
+        "sd": 0.08261355820929149,
+        "blue": 0.06,
+        "worst": 0.98,
+        "raw": 0.40430436273825315,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M07",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 113,
+            "blue": 8,
+            "mean": 1.13
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 96,
+            "blue": 7,
+            "mean": 0.96
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 106,
+            "blue": 6,
+            "mean": 1.06
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 124,
+            "blue": 10,
+            "mean": 1.24
+          }
+        ],
+        "mean": 1.0975,
+        "sd": 0.11786291472158096,
+        "blue": 0.0775,
+        "worst": 0.96,
+        "raw": 0.44940544424725837,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M08",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 96,
+            "blue": 3,
+            "mean": 0.96
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 103,
+            "blue": 4,
+            "mean": 1.03
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 107,
+            "blue": 6,
+            "mean": 1.07
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 132,
+            "blue": 12,
+            "mean": 1.32
+          }
+        ],
+        "mean": 1.095,
+        "sd": 0.15673757260678334,
+        "blue": 0.0625,
+        "worst": 0.96,
+        "raw": 0.47225842162961185,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M08",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 116,
+            "blue": 5,
+            "mean": 1.16
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 93,
+            "blue": 4,
+            "mean": 0.93
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 112,
+            "blue": 9,
+            "mean": 1.12
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 116,
+            "blue": 8,
+            "mean": 1.16
+          }
+        ],
+        "mean": 1.0925,
+        "sd": 0.10996211468804451,
+        "blue": 0.065,
+        "worst": 0.93,
+        "raw": 0.4952140348218569,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M07",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 92,
+            "blue": 7,
+            "mean": 0.92
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 107,
+            "blue": 6,
+            "mean": 1.07
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 106,
+            "blue": 7,
+            "mean": 1.06
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 131,
+            "blue": 14,
+            "mean": 1.31
+          }
+        ],
+        "mean": 1.09,
+        "sd": 0.16186414056238646,
+        "blue": 0.085,
+        "worst": 0.92,
+        "raw": 0.5181964558840082,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M01",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 105,
+            "blue": 5,
+            "mean": 1.05
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 104,
+            "blue": 9,
+            "mean": 1.04
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 109,
+            "blue": 5,
+            "mean": 1.09
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 114,
+            "blue": 8,
+            "mean": 1.14
+          }
+        ],
+        "mean": 1.08,
+        "sd": 0.04546060565661946,
+        "blue": 0.0675,
+        "worst": 1.04,
+        "raw": 0.6088803966576471,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M01",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 114,
+            "blue": 6,
+            "mean": 1.14
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 92,
+            "blue": 8,
+            "mean": 0.92
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 124,
+            "blue": 8,
+            "mean": 1.24
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 102,
+            "blue": 9,
+            "mean": 1.02
+          }
+        ],
+        "mean": 1.08,
+        "sd": 0.13952299690970896,
+        "blue": 0.0775,
+        "worst": 0.92,
+        "raw": 0.6088803966576471,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M06",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 99,
+            "blue": 2,
+            "mean": 0.99
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 107,
+            "blue": 6,
+            "mean": 1.07
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 9,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 117,
+            "blue": 11,
+            "mean": 1.17
+          }
+        ],
+        "mean": 1.0775,
+        "sd": 0.07365459931328115,
+        "blue": 0.07,
+        "worst": 0.99,
+        "raw": 0.6308726322945079,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M07",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 106,
+            "blue": 7,
+            "mean": 1.06
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 95,
+            "blue": 7,
+            "mean": 0.95
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 117,
+            "blue": 8,
+            "mean": 1.17
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 113,
+            "blue": 10,
+            "mean": 1.13
+          }
+        ],
+        "mean": 1.0775,
+        "sd": 0.09639329160614167,
+        "blue": 0.08,
+        "worst": 0.95,
+        "raw": 0.6308726322945079,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M05",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 93,
+            "blue": 5,
+            "mean": 0.93
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 111,
+            "blue": 4,
+            "mean": 1.11
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 103,
+            "blue": 7,
+            "mean": 1.03
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 124,
+            "blue": 13,
+            "mean": 1.24
+          }
+        ],
+        "mean": 1.0775,
+        "sd": 0.1309898214875237,
+        "blue": 0.0725,
+        "worst": 0.93,
+        "raw": 0.6308726322945079,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M08",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 108,
+            "blue": 5,
+            "mean": 1.08
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 97,
+            "blue": 6,
+            "mean": 0.97
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 4,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 117,
+            "blue": 11,
+            "mean": 1.17
+          }
+        ],
+        "mean": 1.075,
+        "sd": 0.08185352771872449,
+        "blue": 0.065,
+        "worst": 0.97,
+        "raw": 0.652454912265015,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M06",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 112,
+            "blue": 5,
+            "mean": 1.12
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 90,
+            "blue": 7,
+            "mean": 0.9
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 117,
+            "blue": 8,
+            "mean": 1.17
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 110,
+            "blue": 8,
+            "mean": 1.1
+          }
+        ],
+        "mean": 1.0725,
+        "sd": 0.1187083260208258,
+        "blue": 0.07,
+        "worst": 0.9,
+        "raw": 0.6735640947107623,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M05",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 104,
+            "blue": 5,
+            "mean": 1.04
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 99,
+            "blue": 8,
+            "mean": 0.99
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 105,
+            "blue": 3,
+            "mean": 1.05
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 115,
+            "blue": 10,
+            "mean": 1.15
+          }
+        ],
+        "mean": 1.0575,
+        "sd": 0.06701989754294363,
+        "blue": 0.065,
+        "worst": 0.99,
+        "raw": 0.7873586257357588,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M05",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 112,
+            "blue": 7,
+            "mean": 1.12
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 87,
+            "blue": 5,
+            "mean": 0.87
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 120,
+            "blue": 8,
+            "mean": 1.2
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 104,
+            "blue": 9,
+            "mean": 1.04
+          }
+        ],
+        "mean": 1.0575,
+        "sd": 0.14103781998693352,
+        "blue": 0.0725,
+        "worst": 0.87,
+        "raw": 0.7873586257357588,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M01",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 94,
+            "blue": 6,
+            "mean": 0.94
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 105,
+            "blue": 5,
+            "mean": 1.05
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 103,
+            "blue": 9,
+            "mean": 1.03
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 116,
+            "blue": 14,
+            "mean": 1.16
+          }
+        ],
+        "mean": 1.045,
+        "sd": 0.09036961141150637,
+        "blue": 0.085,
+        "worst": 0.94,
+        "raw": 0.8616311705297486,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M02",
+          "window": 60,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 104,
+            "blue": 7,
+            "mean": 1.04
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 106,
+            "blue": 8,
+            "mean": 1.06
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 121,
+            "blue": 6,
+            "mean": 1.21
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 85,
+            "blue": 5,
+            "mean": 0.85
+          }
+        ],
+        "mean": 1.04,
+        "sd": 0.147648230602334,
+        "blue": 0.065,
+        "worst": 0.85,
+        "raw": 0.8857123673036952,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M02",
+          "window": 30,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 110,
+            "blue": 4,
+            "mean": 1.1
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 93,
+            "blue": 6,
+            "mean": 0.93
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 108,
+            "blue": 6,
+            "mean": 1.08
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 100,
+            "blue": 7,
+            "mean": 1
+          }
+        ],
+        "mean": 1.0275,
+        "sd": 0.07804912982645398,
+        "blue": 0.0575,
+        "worst": 0.93,
+        "raw": 0.9326023346625585,
+        "adjusted": 1
+      },
+      {
+        "candidate": {
+          "strategy": "M02",
+          "window": 100,
+          "options": {
+            "short": 5,
+            "middle": 15,
+            "reverse": false,
+            "weights": {
+              "M01": 1,
+              "M02": 1,
+              "M03": 1,
+              "M04": 1,
+              "M06": 1,
+              "M07": 1
+            },
+            "pair": 1,
+            "min": 21,
+            "max": 183,
+            "spanMin": 5,
+            "spanMax": 32,
+            "odd": -1,
+            "zones": "",
+            "include": "",
+            "exclude": "",
+            "blues": ""
+          }
+        },
+        "folds": [
+          {
+            "start": "2022147",
+            "end": "2023096",
+            "red": 101,
+            "blue": 6,
+            "mean": 1.01
+          },
+          {
+            "start": "2023097",
+            "end": "2024045",
+            "red": 96,
+            "blue": 6,
+            "mean": 0.96
+          },
+          {
+            "start": "2024046",
+            "end": "2024145",
+            "red": 119,
+            "blue": 11,
+            "mean": 1.19
+          },
+          {
+            "start": "2024146",
+            "end": "2025094",
+            "red": 78,
+            "blue": 5,
+            "mean": 0.78
+          }
+        ],
+        "mean": 0.985,
+        "sd": 0.1686218649325565,
+        "blue": 0.07,
+        "worst": 0.78,
+        "raw": 0.9936487557814093,
+        "adjusted": 1
+      }
+    ],
+    "cut": 3340,
+    "cutoff": "2025094",
+    "prefixHash": "c668e254a5a21020c74893acfca32dfdddb2775f9e2b5f5a827a7e985b7f23df",
+    "winner": {
+      "strategy": "M03",
+      "window": 100,
+      "options": {
+        "short": 5,
+        "middle": 15,
+        "reverse": false,
+        "weights": {
+          "M01": 1,
+          "M02": 1,
+          "M03": 1,
+          "M04": 1,
+          "M06": 1,
+          "M07": 1
+        },
+        "pair": 1,
+        "min": 21,
+        "max": 183,
+        "spanMin": 5,
+        "spanMax": 32,
+        "odd": -1,
+        "zones": "",
+        "include": "",
+        "exclude": "",
+        "blues": ""
+      }
+    },
+    "seal": "ec9b8c0f83a7cb490a86886c05e1a396af73b89fb4ccd94139f6fe3119bcf2da"
+  },
+  "registered": "2026-12-15T06:54:22.674Z",
+  "datasetId": "archive",
+  "datasetName": "双色球历史库",
+  "id": "e887ab535838773318652ccab12e5dd5d34b42670c6a7bf83f4ee534526712fd"
+}
