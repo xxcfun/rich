@@ -271,16 +271,17 @@ onBeforeUnmount(stop)
           <details v-for="v in records" :key="v.id">
             <summary>
               {{ v.target }} · {{ describe(models[v.spec.strategy], s.game) }} ·
-              {{ v.actual ? '已核对' : '待开奖' }}
+              {{ v.verificationWarning ? '待核实' : v.actual ? '已核对' : '待开奖' }}
             </summary>
             <p>截止 {{ v.cutoff }} · {{ new Date(v.created).toLocaleString() }} · 引擎 {{ v.engine }}</p>
-            <p v-if="v.actual">
+            <p v-if="v.verificationWarning" class="warning">{{ v.verificationWarning }}</p>
+            <p v-else-if="v.actual">
               开奖 {{ v.actual.redBalls.map(pad).join(' ') }} +
               {{ backs(v.actual).map(pad).join(' ') }} · 版本
               {{ v.verifiedRevision }}
             </p>
             <div class="row ticket" v-for="(t, i) in v.candidates" :key="i">
-              <Balls :draw="t" /><small v-if="v.actual"
+              <Balls :draw="t" /><small v-if="v.actual && !v.verificationWarning"
                 >{{ s.rule.front }} {{ t.redBalls.filter((n) => v.actual!.redBalls.includes(n)).length }}
                 {{ s.rule.back }} {{ backHits(v.actual, t) }}</small
               >

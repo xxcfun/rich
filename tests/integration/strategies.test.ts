@@ -32,3 +32,22 @@ test('pin forecasts and append actual results only when present', async () => {
   expect(f.candidates).toEqual(top)
   await expect(record(current, rows, next.issue, spec, top)).rejects.toThrow('更新')
 })
+
+test('a late prior-year draw prevents automatic verification of a cross-year target', async () => {
+  const id = await create('跨年核对', 'demo')
+  const rows = archive.slice(0, 30)
+  await commit(preview(JSON.stringify(rows), 'json', [], id, 0))
+  const { current } = await read(id)
+  const last = rows.at(-1)!
+  const target = String(Number(last.issue.slice(0, 4)) + 1) + '001'
+  const top = propose(rows, spec, false).top
+  await record(current, rows, target, spec, top)
+  const actual = { ...last, issue: target, date: target.slice(0, 4) + '-01-01' }
+  const inserted = { ...archive[30] }
+  const [item] = await forecasts(current, [...rows, inserted, actual])
+  expect(item.actual).toBeUndefined()
+  expect(item.verificationWarning).toContain('不一致')
+  const [verified] = await forecasts(current, [...rows, actual])
+  expect(verified.actual).toEqual(actual)
+  expect(verified.verificationWarning).toBeUndefined()
+})

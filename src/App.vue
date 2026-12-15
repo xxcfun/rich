@@ -40,14 +40,17 @@ const showRange = ref(false),
 const title = computed(
   () =>
     nav.find((v) => v[0] === route.path)?.[1] ??
-    (route.path === '/lab/evaluation'
-      ? '自动评估'
-      : route.path === '/lab/backtest'
-        ? '历史回测'
-        : '数据概览'),
+    (route.path === '/pick'
+      ? '下一期选号'
+      : route.path === '/lab/evaluation'
+        ? '自动评估'
+        : route.path === '/lab/backtest'
+          ? '历史回测'
+          : '数据概览'),
 )
 const analysis = computed(
-  () => !['/studio', '/history', '/lab', '/lab/backtest', '/lab/evaluation'].includes(route.path),
+  () =>
+    !['/pick', '/studio', '/history', '/lab', '/lab/backtest', '/lab/evaluation'].includes(route.path),
 )
 watch(title, (v) => (document.title = v + ' · 一路高升'), { immediate: true })
 watch(

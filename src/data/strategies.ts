@@ -23,6 +23,7 @@ export interface Forecast {
   hash: string
   spec: Spec
   candidates: Proposal['top']
+  verificationWarning?: string
   actual?: Draw
   verifiedRevision?: number
 }
@@ -117,13 +118,26 @@ export async function forecasts(dataset: Dataset, rows: Draw[]): Promise<Forecas
   for (const [i, item] of values.entries()) {
     if (item.dataset !== dataset.id) continue
     const id = ids[i]
-    const actual = rows.find((d) => d.issue === item.target)
-    if (!item.actual && actual) {
+    const index = rows.findIndex((d) => d.issue === item.target)
+    const actual = rows[index]
+    const training = rows.slice(Math.max(0, index - item.spec.window), index)
+    const mismatch =
+      actual &&
+      (training.at(-1)?.issue !== item.cutoff ||
+        snapshot(training) !== item.hash ||
+        (item.actual && snapshot([item.actual]) !== snapshot([actual])))
+    if (!item.actual && actual && !mismatch) {
       item.actual = actual
       item.verifiedRevision = dataset.revision
       await tx.store.put(item, id)
     }
-    items.push({ ...item, id })
+    items.push({
+      ...item,
+      id,
+      verificationWarning: mismatch
+        ? '目标期之前的记录与锁定时不一致，请核对期号和训练数据。'
+        : undefined,
+    })
   }
   await tx.done
   return items.reverse()

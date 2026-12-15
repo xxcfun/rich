@@ -55,6 +55,7 @@ const recent = computed(() =>
           第 <b>{{ s.latest.issue }}</b> 期
         </h2>
         <Balls :draw="s.latest" />
+        <RouterLink class="btn primary more" to="/pick">下一期选号 →</RouterLink>
       </div>
       <div class="hero-stats">
         <div

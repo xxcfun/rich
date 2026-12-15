@@ -11,6 +11,7 @@ const router = createRouter({
     { path: '/history', component: () => import('./views/History.vue') },
     { path: '/analysis', component: () => import('./views/Analysis.vue') },
     { path: '/trend', component: () => import('./views/Trend.vue') },
+    { path: '/pick', component: () => import('./views/Pick.vue') },
     { path: '/studio', component: () => import('./views/Studio.vue') },
     { path: '/lab/evaluation', component: () => import('./views/Evaluation.vue') },
     { path: '/lab/backtest', component: () => import('./views/Backtest.vue') },
