@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router'
 import {
   SlidersHorizontal,
   LayoutDashboard,
+  Gauge,
   ChartNoAxesCombined,
   ChartColumn,
   History,
@@ -17,6 +18,7 @@ import {
   ArrowRight,
   ChevronsUpDown,
 } from '@lucide/vue'
+import { hasService } from './data/service'
 import { rules } from './domain'
 import { kindLabel } from './data/archive'
 import { useData } from './stores/data'
@@ -24,6 +26,7 @@ import Range from './components/Range.vue'
 import Detail from './components/Detail.vue'
 import Modal from './components/Modal.vue'
 const nav = [
+  ...(hasService ? [['/dashboard', '研究驾驶舱', Gauge, '研究'] as const] : []),
   ['/home', '数据概览', LayoutDashboard, '首页'],
   ['/trend', '号码走势', ChartNoAxesCombined, '走势'],
   ['/analysis', '统计分析', ChartColumn, '分析'],
@@ -37,22 +40,32 @@ const route = useRoute(),
 const showRange = ref(false),
   showSets = ref(false),
   loading = ref(false)
-const title = computed(
-  () =>
-    nav.find((v) => v[0] === route.path)?.[1] ??
-    (route.path === '/pick'
-      ? '下一期选号'
-      : route.path === '/lab/evaluation'
-        ? '自动评估'
-        : route.path === '/lab/backtest'
-          ? '历史回测'
-          : '数据概览'),
+const title = computed(() =>
+  route.path === '/lab/validation'
+    ? '统一统计验证'
+    : (nav.find((v) => v[0] === route.path)?.[1] ??
+      (route.path === '/pick'
+        ? '下一期选号'
+        : route.path === '/lab/evaluation'
+          ? '自动评估'
+          : route.path === '/lab/backtest'
+            ? '历史回测'
+            : '数据概览')),
 )
 const analysis = computed(
   () =>
-    !['/pick', '/studio', '/history', '/lab', '/lab/backtest', '/lab/evaluation'].includes(route.path),
+    ![
+      '/dashboard',
+      '/pick',
+      '/studio',
+      '/history',
+      '/lab',
+      '/lab/backtest',
+      '/lab/evaluation',
+      '/lab/validation',
+    ].includes(route.path),
 )
-watch(title, (v) => (document.title = v + ' · 一路高升'), { immediate: true })
+watch(title, (v) => (document.title = v + ' · 希望你一夜暴富'), { immediate: true })
 watch(
   () => route.path,
   () => {
@@ -80,7 +93,9 @@ void s.load()
 </script>
 <template>
   <aside>
-    <RouterLink to="/home" class="brand"><img src="/mark.svg" alt="" />一路高升</RouterLink>
+    <RouterLink :to="hasService ? '/dashboard' : '/home'" class="brand"
+      ><img src="/mark.svg" alt="" />希望你一夜暴富</RouterLink
+    >
     <div class="nav-label">工作空间</div>
     <nav>
       <RouterLink
@@ -160,7 +175,10 @@ void s.load()
             {{ s.issues.gaps[0] || s.issues.dates[0] }} · 统计按实有记录计算，缺口处中断遗漏
           </div>
         </template>
-        <section v-if="!route.path.startsWith('/lab') && !s.rows.length" class="card empty">
+        <section
+          v-if="route.path !== '/dashboard' && !route.path.startsWith('/lab') && !s.rows.length"
+          class="card empty"
+        >
           <Database />
           <h2>还没有开奖记录</h2>
           <p>导入 CSV 或 JSON 文件，或在独立演示库中查看样例。</p>

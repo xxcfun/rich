@@ -1,0 +1,129 @@
+{
+  "period": "2026-12",
+  "created": "2026-12-16T14:47:19+08:00",
+  "archive": {
+    "game": "dlt",
+    "total": 2961,
+    "first": "07001",
+    "latest": {
+      "issue": "26143",
+      "date": "2026-12-14",
+      "redBalls": [
+        1,
+        4,
+        21,
+        25,
+        28
+      ],
+      "blueBall": 6,
+      "blueBall2": 10
+    },
+    "hash": "d4f2f1776050ae8e36c7a1a436f1ee413980c36f9bd991d022dac283d81c804f"
+  },
+  "draws": [
+    {
+      "issue": "26138",
+      "date": "2026-12-02",
+      "redBalls": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "blueBall": 6,
+      "blueBall2": 8
+    },
+    {
+      "issue": "26139",
+      "date": "2026-12-05",
+      "redBalls": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "blueBall": 4,
+      "blueBall2": 5
+    },
+    {
+      "issue": "26140",
+      "date": "2026-12-07",
+      "redBalls": [
+        2,
+        4,
+        12,
+        18,
+        27
+      ],
+      "blueBall": 5,
+      "blueBall2": 12
+    },
+    {
+      "issue": "26141",
+      "date": "2026-12-09",
+      "redBalls": [
+        1,
+        2,
+        6,
+        18,
+        34
+      ],
+      "blueBall": 8,
+      "blueBall2": 11
+    },
+    {
+      "issue": "26142",
+      "date": "2026-12-12",
+      "redBalls": [
+        13,
+        23,
+        28,
+        31,
+        35
+      ],
+      "blueBall": 3,
+      "blueBall2": 9
+    },
+    {
+      "issue": "26143",
+      "date": "2026-12-14",
+      "redBalls": [
+        1,
+        4,
+        21,
+        25,
+        28
+      ],
+      "blueBall": 6,
+      "blueBall2": 10
+    }
+  ],
+  "warnings": [],
+  "locked": 1,
+  "evaluated": 0,
+  "excluded": 0,
+  "scores": {
+    "front": [],
+    "back": []
+  },
+  "history": {
+    "front": {
+      "name": "M13 神经网络",
+      "mean": 0.78,
+      "expected": 0.7142857142857143,
+      "significant": 0
+    },
+    "back": {
+      "name": "M10 随机森林",
+      "mean": 0.375,
+      "expected": 0.3333333333333333,
+      "significant": 0
+    }
+  },
+  "test": [
+    "25094",
+    "26143"
+  ]
+}

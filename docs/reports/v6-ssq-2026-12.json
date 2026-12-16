@@ -1,0 +1,142 @@
+{
+  "period": "2026-12",
+  "created": "2026-12-16T14:47:18+08:00",
+  "archive": {
+    "game": "ssq",
+    "total": 3541,
+    "first": "2003001",
+    "latest": {
+      "issue": "2026144",
+      "date": "2026-12-15",
+      "redBalls": [
+        10,
+        13,
+        27,
+        30,
+        31,
+        32
+      ],
+      "blueBall": 8
+    },
+    "hash": "4ed86e714db5e5eb93b311c65d38e015afd819f3cfacf2d26e808b004ef3d45f"
+  },
+  "draws": [
+    {
+      "issue": "2026138",
+      "date": "2026-12-01",
+      "redBalls": [
+        2,
+        14,
+        19,
+        21,
+        24,
+        27
+      ],
+      "blueBall": 10
+    },
+    {
+      "issue": "2026139",
+      "date": "2026-12-03",
+      "redBalls": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blueBall": 3
+    },
+    {
+      "issue": "2026140",
+      "date": "2026-12-06",
+      "redBalls": [
+        1,
+        6,
+        7,
+        10,
+        12,
+        18
+      ],
+      "blueBall": 2
+    },
+    {
+      "issue": "2026141",
+      "date": "2026-12-08",
+      "redBalls": [
+        10,
+        15,
+        20,
+        28,
+        32,
+        33
+      ],
+      "blueBall": 1
+    },
+    {
+      "issue": "2026142",
+      "date": "2026-12-10",
+      "redBalls": [
+        1,
+        3,
+        5,
+        15,
+        21,
+        22
+      ],
+      "blueBall": 8
+    },
+    {
+      "issue": "2026143",
+      "date": "2026-12-13",
+      "redBalls": [
+        7,
+        15,
+        17,
+        21,
+        27,
+        30
+      ],
+      "blueBall": 14
+    },
+    {
+      "issue": "2026144",
+      "date": "2026-12-15",
+      "redBalls": [
+        10,
+        13,
+        27,
+        30,
+        31,
+        32
+      ],
+      "blueBall": 8
+    }
+  ],
+  "warnings": [],
+  "locked": 1,
+  "evaluated": 0,
+  "excluded": 0,
+  "scores": {
+    "front": [],
+    "back": []
+  },
+  "history": {
+    "front": {
+      "name": "M01 历史频率",
+      "mean": 1.225,
+      "expected": 1.0909090909090908,
+      "significant": 0
+    },
+    "back": {
+      "name": "M11 XGBoost",
+      "mean": 0.105,
+      "expected": 0.0625,
+      "significant": 0
+    }
+  },
+  "test": [
+    "2025096",
+    "2026144"
+  ]
+}

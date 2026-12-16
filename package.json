@@ -1,8 +1,8 @@
 {
-  "name": "rising-all-the-way",
+  "name": "rich",
   "private": true,
   "type": "module",
-  "version": "4.0.0",
+  "version": "6.1.0",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
@@ -12,12 +12,8 @@
     "test:unit": "vitest run tests/unit",
     "test:integration": "vitest run tests/integration",
     "test:e2e": "playwright test",
-    "data:update": "python3 scripts/update_ssq.py",
-    "data:update:dlt": "python3 scripts/update_dlt.py",
-    "postdata:update:dlt": "npm run evaluate:forward:dlt",
     "evaluate:dlt": "npm run evaluate -- --dlt",
     "evaluate:forward:dlt": "npm run evaluate:forward -- --dlt",
-    "postdata:update": "npm run evaluate:forward",
     "evaluate": "node_modules/.bin/esbuild scripts/evaluate.ts --bundle --platform=node --loader:.csv=text --outfile=node_modules/.cache/rising-eval.cjs && node node_modules/.cache/rising-eval.cjs",
     "evaluate:forward": "node_modules/.bin/esbuild scripts/forward.ts --bundle --platform=node --loader:.csv=text --outfile=node_modules/.cache/rising-forward.cjs && node node_modules/.cache/rising-forward.cjs"
   },

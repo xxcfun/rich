@@ -1,0 +1,50 @@
+{
+  "period": "2026-12-16",
+  "created": "2026-12-16T14:47:19+08:00",
+  "archive": {
+    "game": "dlt",
+    "total": 2961,
+    "first": "07001",
+    "latest": {
+      "issue": "26143",
+      "date": "2026-12-14",
+      "redBalls": [
+        1,
+        4,
+        21,
+        25,
+        28
+      ],
+      "blueBall": 6,
+      "blueBall2": 10
+    },
+    "hash": "d4f2f1776050ae8e36c7a1a436f1ee413980c36f9bd991d022dac283d81c804f"
+  },
+  "draws": [],
+  "warnings": [],
+  "locked": 1,
+  "evaluated": 0,
+  "excluded": 0,
+  "scores": {
+    "front": [],
+    "back": []
+  },
+  "history": {
+    "front": {
+      "name": "M13 神经网络",
+      "mean": 0.78,
+      "expected": 0.7142857142857143,
+      "significant": 0
+    },
+    "back": {
+      "name": "M10 随机森林",
+      "mean": 0.375,
+      "expected": 0.3333333333333333,
+      "significant": 0
+    }
+  },
+  "test": [
+    "25094",
+    "26143"
+  ]
+}

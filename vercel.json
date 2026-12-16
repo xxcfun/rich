@@ -1,0 +1,3 @@
+{
+  "buildCommand": "VITE_RISING_API_ORIGIN=https://api.rich.xxcfun.cn npm run build"
+}

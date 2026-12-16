@@ -8,7 +8,10 @@ import { useData } from '../stores/data'
 import { create, commit } from '../data/db'
 import { preview, encode, type Plan, type Format } from '../data/codec'
 import { runWorker } from '../workers/job'
+import { hasService, fallback } from '../data/service'
 import { kindLabel } from '../data/archive'
+import ModelCenter from '../components/ModelCenter.vue'
+import Experiments from '../components/Experiments.vue'
 import Modal from '../components/Modal.vue'
 import { backs, rules } from '../domain'
 const s = useData(),
@@ -24,6 +27,7 @@ const plan = shallowRef<Plan>(),
   filename = ref(''),
   digest = ref('')
 const busy = computed(() => saving.value || parsing.value || s.switching)
+
 let cancel = () => {}
 function clear() {
   cancel()
@@ -174,20 +178,42 @@ function download(format: Format, sample = false) {
     <section class="card">
       <div class="row">
         <h2>历史回测</h2>
+        <RouterLink
+          v-if="hasService && s.current.kind === 'archive'"
+          class="btn primary"
+          to="/lab/validation"
+          >统一统计验证</RouterLink
+        >
         <RouterLink class="link" to="/lab/evaluation">自动评估与样本外验证</RouterLink>
         <RouterLink class="link" to="/studio">策略研究</RouterLink>
         <RouterLink class="btn primary" to="/lab/backtest">进入回测</RouterLink>
       </div>
       <p>使用当前数据集，比较历史策略与均匀随机选号。已保存的报告可重复验证。</p>
     </section>
+    <ModelCenter
+      v-if="hasService && s.current.kind === 'archive'"
+      :key="'center' + s.game"
+      :game="s.game"
+    />
+    <Experiments
+      v-if="hasService && s.current.kind === 'archive'"
+      :key="s.game"
+      :game="s.game"
+      :issue="s.saved.at(-1)!.issue"
+    />
     <section class="card" v-if="s.current.kind === 'archive'">
       <h2>{{ s.rule.name }}历史库 · 只读</h2>
       <p>
         {{ s.saved[0].date }} 至 {{ s.saved.at(-1)?.date }}，共 {{ s.saved.length }} 期。<span
           v-if="s.game === 'ssq'"
           >2013 年起取自中国福彩网，早期记录来自公开历史档案。</span
-        ><span v-else>取自中国体彩网，前区 35 选 5，后区 12 选 2。</span>随应用构建更新，不实时同步。
+        ><span v-else>取自中国体彩网，前区 35 选 5，后区 12 选 2。</span
+        ><span v-if="!hasService">随应用构建更新，不实时同步。</span>
       </p>
+      <template v-if="hasService">
+        <p v-if="fallback.has(s.game)" role="alert">服务数据加载失败，当前显示内置快照。</p>
+        <p v-if="error && !creating" role="alert">{{ error }}</p>
+      </template>
       <p v-if="s.game === 'ssq'">
         早期有 7 期日期在公开档案中存在分歧，历史页以 * 标注。对应红蓝球号码一致。
       </p>

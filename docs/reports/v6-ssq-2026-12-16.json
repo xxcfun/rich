@@ -1,0 +1,50 @@
+{
+  "period": "2026-12-16",
+  "created": "2026-12-16T14:47:18+08:00",
+  "archive": {
+    "game": "ssq",
+    "total": 3541,
+    "first": "2003001",
+    "latest": {
+      "issue": "2026144",
+      "date": "2026-12-15",
+      "redBalls": [
+        10,
+        13,
+        27,
+        30,
+        31,
+        32
+      ],
+      "blueBall": 8
+    },
+    "hash": "4ed86e714db5e5eb93b311c65d38e015afd819f3cfacf2d26e808b004ef3d45f"
+  },
+  "draws": [],
+  "warnings": [],
+  "locked": 1,
+  "evaluated": 0,
+  "excluded": 0,
+  "scores": {
+    "front": [],
+    "back": []
+  },
+  "history": {
+    "front": {
+      "name": "M01 历史频率",
+      "mean": 1.225,
+      "expected": 1.0909090909090908,
+      "significant": 0
+    },
+    "back": {
+      "name": "M11 XGBoost",
+      "mean": 0.105,
+      "expected": 0.0625,
+      "significant": 0
+    }
+  },
+  "test": [
+    "2025096",
+    "2026144"
+  ]
+}
