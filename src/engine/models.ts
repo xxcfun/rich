@@ -66,6 +66,7 @@ export interface Spec {
   count: number
   window: number
   seed: string
+  diversify?: boolean
 }
 export function isModel(s: string): s is Model {
   return Object.hasOwn(models, s)
@@ -264,17 +265,35 @@ export function cooccurrence(rows: Draw[]) {
 }
 type Candidate = Balls & { score: number; pairScore: number }
 export function propose(rows: Draw[], spec: Spec, diagnostics = true) {
-  const r = rules[spec.game ?? 'ssq']
   if (diagnostics) assertGame(rows, spec.game ?? 'ssq')
-  const { include, exclude, blues, zones } = validate(spec)
+  validate(spec)
   if (rows.length < spec.window) throw Error('训练数据不足')
   if (diagnostics) {
     const { gaps, dates } = quality(rows)
     if (gaps.length || dates.length) throw Error(gaps[0] || dates[0])
   }
+  const result = rankCandidates(rows, spec, diagnostics && !spec.diversify, [])
+  if (spec.diversify) {
+    while (result.top.length < spec.count) {
+      const next = rankCandidates(rows, spec, false, result.top)
+      result.top.push(next.top[0])
+    }
+  }
+  return result
+}
+
+function rankCandidates(rows: Draw[], spec: Spec, diagnostics: boolean, previous: Candidate[]) {
+  const r = rules[spec.game ?? 'ssq']
+  const { include, exclude, blues, zones } = validate(spec)
+  const limit = spec.diversify ? 1 : spec.count
   const red = singles(rows, true, spec),
     blue = singles(rows, false, spec),
     o = spec.options
+  // Penalize reuse before sorting so the search bound remains valid.
+  for (const ticket of previous) {
+    for (const id of ticket.redBalls) red[id - 1].score -= 25
+    for (const id of backs(ticket)) blue[id - 1].score -= 100
+  }
   const byScore = (a: { score: number; id: number }, b: { score: number; id: number }) =>
     b.score - a.score || a.id - b.id
   const pool = red.filter((a) => !exclude.includes(a.id) && !include.includes(a.id)).sort(byScore)
@@ -313,11 +332,11 @@ export function propose(rows: Draw[], spec: Spec, diagnostics = true) {
   }
   const counts = { available: 0, sum: 0, span: 0, odd: 0, zones: 0 }
   const chosen = include.slice()
-  const cutoff = () => (top.length < spec.count ? -Infinity : top[top.length - 1].score)
+  const cutoff = () => (top.length < limit ? -Infinity : top[top.length - 1].score)
   function search(index: number, single: number, pairs: number) {
     const remaining = r.count - chosen.length
     // Optimistic bound ignores restrictions and assigns the largest observed count to every missing pair.
-    if (!diagnostics && top.length === spec.count) {
+    if (!diagnostics && top.length === limit) {
       let best = single + allowed[0].score
       for (let i = 0; i < remaining; i++) best += pool[index + i].score
       best += weight * unit * (pairs + maxPair * (r.pairs - (chosen.length * (chosen.length - 1)) / 2))
@@ -368,10 +387,19 @@ export function propose(rows: Draw[], spec: Spec, diagnostics = true) {
         score,
         pairScore,
       }
-      if (top.length < spec.count || compare(candidate, top[top.length - 1]) < 0) {
+      if (
+        previous.some(
+          (t) =>
+            t.blueBall === candidate.blueBall &&
+            t.blueBall2 === candidate.blueBall2 &&
+            t.redBalls.every((id, i) => candidate.redBalls[i] === id),
+        )
+      )
+        continue
+      if (top.length < limit || compare(candidate, top[top.length - 1]) < 0) {
         top.push(candidate)
         top.sort(compare)
-        if (top.length > spec.count) top.pop()
+        if (top.length > limit) top.pop()
       }
     }
   }
@@ -385,7 +413,7 @@ export function propose(rows: Draw[], spec: Spec, diagnostics = true) {
     existing,
   )
   const available = counts.zones * allowed.length
-  if (top.length < spec.count)
+  if (top.length < limit)
     throw Error(
       '候选不足，' +
         r.front +

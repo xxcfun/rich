@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, shallowRef, toRaw, watch } from 'vue'
+import { windows } from '../engine/windows'
 import { useRouter } from 'vue-router'
 import { SlidersHorizontal, ArrowUpRight, ChartColumn, Save, History } from '@lucide/vue'
 import { useData } from '../stores/data'
@@ -142,17 +143,47 @@ onBeforeUnmount(stop)
           </select></label
         >
         <p>{{ describe(explanations[spec.strategy], s.game) }}</p>
-        <div class="pair">
-          <label
-            >训练期数<input
-              type="number"
-              required
-              min="2"
-              :max="s.saved.length"
-              v-model.number="spec.window" /></label
-          ><label
-            >候选注数<input required type="number" min="1" max="16" v-model.number="spec.count"
-          /></label>
+        <label class="numeric"
+          >训练期数<input
+            type="number"
+            required
+            min="2"
+            :max="s.saved.length"
+            v-model.number="spec.window"
+        /></label>
+        <div class="shortcuts" role="group" aria-label="快速选择训练期数">
+          <button
+            type="button"
+            v-for="n in windows"
+            :key="n"
+            :disabled="n > s.saved.length"
+            :aria-pressed="spec.window === n"
+            @click="spec.window = n"
+          >
+            {{ n }}期
+          </button>
+          <button
+            type="button"
+            :disabled="s.saved.length < 2"
+            :aria-pressed="spec.window === s.saved.length"
+            @click="spec.window = s.saved.length"
+          >
+            全部
+          </button>
+        </div>
+        <label class="numeric"
+          >候选注数<input required type="number" min="1" max="16" v-model.number="spec.count"
+        /></label>
+        <div class="shortcuts counts" role="group" aria-label="快速选择候选注数">
+          <button
+            type="button"
+            v-for="n in [1, 3, 5, 10, 16]"
+            :key="n"
+            :aria-pressed="spec.count === n"
+            @click="spec.count = n"
+          >
+            {{ n }}注
+          </button>
         </div>
         <button type="button" class="link" :aria-expanded="advanced" @click="advanced = !advanced">
           {{ advanced ? '收起专业参数' : '展开专业参数' }} · 权重与筛选
@@ -335,13 +366,32 @@ select,
 .wide {
   color: #052a23;
 }
-.pair {
+.numeric {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
+  grid-template-columns: 1fr 45%;
+  align-items: center;
+  margin: 12px 0 6px;
 }
-.pair label {
-  margin: 0;
+.shortcuts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  margin-bottom: 10px;
+}
+.shortcuts.counts {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.shortcuts button {
+  min-width: 0;
+  padding: 0;
+  min-height: 36px;
+  font-size: 12px;
+}
+.shortcuts button[aria-pressed='true'] {
+  background: var(--mint);
+  border-color: var(--mint);
+  color: #052a23;
+  font-weight: 700;
 }
 .ticket {
   padding: 12px 0;

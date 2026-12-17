@@ -2,7 +2,9 @@
 import { computed, onBeforeUnmount, ref, shallowRef, watch } from 'vue'
 import { useData } from '../stores/data'
 import { backHits } from '../domain'
-import { defaults, type Proposal, type Spec } from '../engine/models'
+import { listRuns, type Run } from '../data/runs'
+import { version as engineVersion } from '../engine/backtest'
+import { models, isModel, defaults, type Proposal, type Spec } from '../engine/models'
 import { forecasts, record, type Forecast } from '../data/strategies'
 import WindowResults from './WindowResults.vue'
 import { windows } from '../engine/windows'
@@ -28,8 +30,16 @@ function applyWindow(size: number) {
   selection.value = size || 'all'
   router.push('/pick')
 }
-const trainingWindow = computed(() => (selection.value === 'all' ? s.saved.length : selection.value))
-const insufficient = computed(() => trainingWindow.value <= 15 || s.saved.length < trainingWindow.value)
+const runs = shallowRef<Run[]>([])
+const choice = ref('M03')
+const diversify = ref(true)
+const selected = computed(() => runs.value.find((run) => run.id === choice.value)?.config)
+const trainingWindow = computed(
+  () => selected.value?.window ?? (selection.value === 'all' ? s.saved.length : selection.value),
+)
+const insufficient = computed(
+  () => (!selected.value && trainingWindow.value <= 15) || s.saved.length < trainingWindow.value,
+)
 watch(defaultWindow, (value) => {
   selection.value = value
 })
@@ -55,6 +65,16 @@ function stop() {
 
 async function refresh() {
   const version = ++revision
+  const history = await listRuns(s.game)
+  if (version !== revision || leaving) return
+  runs.value = history.filter(
+    (run) =>
+      run.dataset.id === s.current?.id &&
+      run.state === 'completed' &&
+      run.engine === engineVersion &&
+      run.config.mode === 'rolling' &&
+      isModel(run.config.strategy),
+  )
   const list = await forecasts(s.current!, s.saved)
   if (version === revision && !leaving) entries.value = list
 }
@@ -62,6 +82,8 @@ async function refresh() {
 watch(
   () => s.saved,
   () => {
+    choice.value = 'M03'
+    runs.value = []
     stop()
     draft.value = undefined
     error.value = ''
@@ -80,7 +102,7 @@ onBeforeUnmount(() => {
   stop()
 })
 
-watch([selection, count], () => {
+watch([selection, count, choice, diversify], () => {
   saveLocal(key, { count: count.value, size: selection.value === 'all' ? 0 : selection.value })
   draft.value = undefined
   saved.value = false
@@ -93,13 +115,17 @@ function generate() {
   saved.value = false
   draft.value = undefined
   error.value = ''
+  const config = selected.value
+  const strategy = config?.strategy ?? choice.value
+  if (!isModel(strategy)) return
   const spec: Spec = {
     game: s.game,
-    strategy: 'M03',
+    strategy,
+    diversify: diversify.value && count.value > 1,
     window: trainingWindow.value,
     count: count.value,
-    seed: s.game + '-2026',
-    options: defaults(s.game),
+    seed: config?.seed ?? s.game + '-2026',
+    options: config?.options ?? defaults(s.game),
   }
   const job = new Worker(new URL('../workers/propose.ts', import.meta.url), { type: 'module' })
   worker = job
@@ -150,8 +176,40 @@ async function save() {
         <a class="link" :href="official" target="_blank" rel="noopener">核对官方开奖 ↗</a>
         <RouterLink class="link" to="/lab">数据更新与导入</RouterLink>
       </div>
+      <div class="flex">
+        <label
+          >选号策略
+          <select v-model="choice" :disabled="busy">
+            <option v-for="(name, id) in models" :key="id" :value="id">{{ id }} · {{ name }}</option>
+            <optgroup v-if="runs.length" label="已完成的滚动回测">
+              <option v-for="run in runs" :key="run.id" :value="run.id">
+                {{ run.config.strategy }} · {{ run.config.window }}期 · {{ run.config.start }}–{{
+                  run.config.end
+                }}
+                · {{ run.config.count }}注 · {{ run.config.split }} ·
+                {{ run.created.slice(0, 16).replace('T', ' ') }}
+                {{
+                  run.metrics
+                    ? ' · 每注平均命中 ' +
+                      run.metrics.red.toFixed(2) +
+                      ' / ' +
+                      run.metrics.blue.toFixed(2)
+                    : ''
+                }}
+              </option>
+            </optgroup>
+          </select>
+        </label>
+        <RouterLink class="link" to="/lab/backtest">查看策略回测</RouterLink>
+        <label
+          ><input v-model="diversify" type="checkbox" :disabled="busy || count === 1" /> 分散选号</label
+        >
+      </div>
+      <small v-if="selected"
+        >沿用回测的窗口、参数和种子。注数或分散方式变化后，原回测结果不再直接适用。</small
+      >
       <form class="settings" @submit.prevent="generate">
-        <div class="window-field">
+        <div v-if="!selected" class="window-field">
           <div class="row">
             <label for="window-size">训练窗口</label
             ><RouterLink class="link" to="/pick?view=results">回测结果</RouterLink>
@@ -172,10 +230,13 @@ async function save() {
         <button class="primary" :disabled="busy || insufficient">生成候选</button>
       </form>
       <small
-        >M03 · 按最近 5 期、15 期和
-        {{ trainingWindow }} 期做多周期排名。候选仅供研究，尚无证据表明能稳定提高命中率。</small
+        >{{
+          diversify && count > 1 ? '首注按原评分选取，后续优先减少重复号码。' : '按原评分排序。'
+        }}候选仅供研究，尚无证据表明能稳定提高命中率。</small
       >
-      <p v-if="s.saved.length <= 15">多周期排名至少需要 16 期，请补充数据或切换至只读历史库。</p>
+      <p v-if="!selected && s.saved.length <= 15">
+        默认选号至少需要 16 期，请补充数据或切换至只读历史库。
+      </p>
       <p v-else-if="insufficient">
         当前库有 {{ s.saved.length }} 期，所选窗口需要 {{ trainingWindow }} 期。
         {{ s.saved.length >= 30 ? '请选择较短的训练窗口或补充数据。' : '可选择全部或补充数据。' }}
