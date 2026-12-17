@@ -19,6 +19,7 @@ import ModelOptions from '../components/ModelOptions.vue'
 import Balls from '../components/Balls.vue'
 const s = useData(),
   router = useRouter()
+const advanced = ref(false)
 const spec = ref<Spec>({
   strategy: 'M08',
   options: defaults(s.game),
@@ -106,6 +107,7 @@ function freeze() {
   })
 }
 function apply(p: Preset) {
+  advanced.value = true
   name.value = p.name
   spec.value = structuredClone(p.spec)
 }
@@ -152,8 +154,21 @@ onBeforeUnmount(stop)
             >候选注数<input required type="number" min="1" max="16" v-model.number="spec.count"
           /></label>
         </div>
-        <ModelOptions v-model="spec.options" :model="spec.strategy" />
-        <label>同分排序种子<input required v-model.trim="spec.seed" maxlength="80" /></label>
+        <button type="button" class="link" :aria-expanded="advanced" @click="advanced = !advanced">
+          {{ advanced ? '收起专业参数' : '展开专业参数' }} · 权重与筛选
+        </button>
+        <small
+          v-if="
+            !advanced &&
+            (JSON.stringify(spec.options) !== JSON.stringify(defaults(s.game)) ||
+              spec.seed !== s.game + '-2026')
+          "
+          >自定义参数仍在生效</small
+        >
+        <template v-if="advanced">
+          <ModelOptions v-model="spec.options" :model="spec.strategy" />
+          <label>同分排序种子<input required v-model.trim="spec.seed" maxlength="80" /></label>
+        </template>
         <button class="primary wide" :disabled="busy">生成候选</button>
         <label>策略名称<input v-model.trim="name" maxlength="32" /></label>
         <div class="row">

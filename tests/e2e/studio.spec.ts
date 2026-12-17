@@ -8,6 +8,7 @@ test('generate, save version, backtest with preset and compare', async ({ page }
   await page.getByText('保存版本').click()
   await expect(page.getByText('已保存新版本')).toBeVisible()
   await page.getByLabel('评分模型').selectOption('M06')
+  await page.getByText(/展开专业参数/).click()
   await page.getByText('组合筛选').click()
   await page.getByLabel('必含红球').fill('03 12')
   await page.getByLabel('排除红球').fill('12')

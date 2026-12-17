@@ -4,6 +4,9 @@ import { useRoute, useRouter } from 'vue-router'
 import {
   SlidersHorizontal,
   LayoutDashboard,
+  Ticket,
+  Bookmark,
+  Menu,
   Gauge,
   ChartNoAxesCombined,
   ChartColumn,
@@ -29,11 +32,15 @@ const nav = [
   ...(hasService ? [['/dashboard', '研究驾驶舱', Gauge, '研究'] as const] : []),
   ['/home', '数据概览', LayoutDashboard, '首页'],
   ['/trend', '号码走势', ChartNoAxesCombined, '走势'],
+  ['/pick', '快捷选号', Ticket, '选号'],
+  ['/predictions', '我的预测', Bookmark, '我的预测'],
   ['/analysis', '统计分析', ChartColumn, '分析'],
   ['/studio', '策略研究', SlidersHorizontal, '策略'],
   ['/history', '历史开奖', History, '历史'],
   ['/lab', '实验室', FlaskConical, '实验室'],
 ] as const
+const more = ref(false)
+const secondary = nav.filter(([path]) => !['/home', '/trend', '/pick', '/predictions'].includes(path))
 const route = useRoute(),
   router = useRouter(),
   s = useData()
@@ -41,12 +48,14 @@ const showRange = ref(false),
   showSets = ref(false),
   loading = ref(false)
 const title = computed(() =>
-  route.path === '/lab/validation'
-    ? '统一统计验证'
-    : (nav.find((v) => v[0] === route.path)?.[1] ??
-      (route.path === '/pick'
-        ? '下一期选号'
-        : route.path === '/lab/evaluation'
+  route.path === '/pick'
+    ? route.query.view === 'results'
+      ? '窗口回测'
+      : '下一期选号'
+    : route.path === '/lab/validation'
+      ? '统一统计验证'
+      : (nav.find((v) => v[0] === route.path)?.[1] ??
+        (route.path === '/lab/evaluation'
           ? '自动评估'
           : route.path === '/lab/backtest'
             ? '历史回测'
@@ -57,6 +66,7 @@ const analysis = computed(
     ![
       '/dashboard',
       '/pick',
+      '/predictions',
       '/studio',
       '/history',
       '/lab',
@@ -99,14 +109,37 @@ void s.load()
     <div class="nav-label">工作空间</div>
     <nav>
       <RouterLink
-        :class="{ 'router-link-active': path === '/lab' && route.path.startsWith('/lab/') }"
+        :class="{
+          extra: secondary.some((item) => item[0] === path),
+          'router-link-active': path === '/lab' && route.path.startsWith('/lab/'),
+        }"
         v-for="[path, name, icon, short] in nav"
         :key="path"
         :to="path"
         ><component :is="icon" /><span class="desktop">{{ name }}</span
         ><span class="mobile">{{ short }}</span></RouterLink
       >
+      <button
+        class="mobile more-menu"
+        :class="{ current: secondary.some((item) => route.path.startsWith(item[0])) }"
+        @click="more = true"
+      >
+        <Menu />更多
+      </button>
     </nav>
+    <Modal v-if="more" title="更多功能" @close="more = false">
+      <div class="stack">
+        <RouterLink
+          class="btn"
+          v-for="[path, name, icon] in secondary"
+          :key="path"
+          :to="path"
+          @click="more = false"
+          ><component :is="icon" />{{ name }}</RouterLink
+        >
+        <RouterLink class="btn" to="/pick?view=results" @click="more = false">训练窗口回测</RouterLink>
+      </div></Modal
+    >
     <div class="bottom">
       <button class="db" @click="showSets = true">
         <Database /><span

@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Predictions from './Predictions.vue'
 import { computed, defineAsyncComponent, ref } from 'vue'
 import { ArrowUpRight, History, ChartSpline, Medal, ChevronRight } from '@lucide/vue'
 import { useData } from '../stores/data'
@@ -71,6 +72,7 @@ const recent = computed(() =>
         </div>
       </div>
     </section>
+    <Predictions compact />
     <div class="split">
       <section class="card">
         <div class="row">

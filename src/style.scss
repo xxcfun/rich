@@ -1148,3 +1148,25 @@ dialog::backdrop {
     max-height: 67dvh;
   }
 }
+
+@media (max-width: 1199px) {
+  nav a.extra {
+    display: none;
+  }
+  nav .more-menu {
+    flex: 1;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 12px;
+    background: none;
+    border: 0;
+    padding: 10px 0;
+    color: var(--muted);
+  }
+  nav .current {
+    color: var(--mint);
+  }
+  nav a[href='#/pick'] svg {
+    color: var(--mint);
+  }
+}

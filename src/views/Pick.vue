@@ -6,16 +6,29 @@ import { defaults, type Proposal, type Spec } from '../engine/models'
 import { forecasts, record, type Forecast } from '../data/strategies'
 import WindowResults from './WindowResults.vue'
 import { windows } from '../engine/windows'
+import TicketActions from '../components/TicketActions.vue'
+import { loadLocal, saveLocal } from '../data/local'
+import { useRouter } from 'vue-router'
 import Balls from '../components/Balls.vue'
 
 const s = useData()
-const count = ref(3)
-
+const router = useRouter()
+const key = 'picker:' + s.current!.id
+const prefs = loadLocal(key, { count: 3, size: s.game === 'dlt' ? 60 : 100 })
+const count = ref([1, 3, 5, 10].includes(prefs.count) ? prefs.count : 3)
 const defaultWindow = computed(() => (s.game === 'dlt' ? 60 : 100))
-const selection = ref<number | 'all'>(defaultWindow.value)
-const trainingWindow = computed(() =>
-  selection.value === 'all' ? s.saved.length : selection.value,
+const selection = ref<number | 'all'>(
+  prefs.size === 0
+    ? 'all'
+    : windows.includes(prefs.size) && prefs.size <= s.saved.length
+      ? prefs.size
+      : defaultWindow.value,
 )
+function applyWindow(size: number) {
+  selection.value = size || 'all'
+  router.push('/pick')
+}
+const trainingWindow = computed(() => (selection.value === 'all' ? s.saved.length : selection.value))
 const insufficient = computed(() => trainingWindow.value <= 15 || s.saved.length < trainingWindow.value)
 watch(defaultWindow, (value) => {
   selection.value = value
@@ -68,6 +81,7 @@ onBeforeUnmount(() => {
 })
 
 watch([selection, count], () => {
+  saveLocal(key, { count: count.value, size: selection.value === 'all' ? 0 : selection.value })
   draft.value = undefined
   saved.value = false
   error.value = ''
@@ -122,7 +136,7 @@ async function save() {
 </script>
 
 <template>
-  <WindowResults v-if="$route.query.view === 'results'" />
+  <WindowResults @apply="applyWindow" v-if="$route.query.view === 'results'" />
   <div v-else class="stack">
     <section class="card stack">
       <div class="row">
@@ -136,17 +150,19 @@ async function save() {
         <a class="link" :href="official" target="_blank" rel="noopener">核对官方开奖 ↗</a>
         <RouterLink class="link" to="/lab">数据更新与导入</RouterLink>
       </div>
-      <form class="flex" @submit.prevent="generate">
-        <label
-          >训练窗口
-          <select v-model="selection" :disabled="busy">
+      <form class="settings" @submit.prevent="generate">
+        <div class="window-field">
+          <div class="row">
+            <label for="window-size">训练窗口</label
+            ><RouterLink class="link" to="/pick?view=results">回测结果</RouterLink>
+          </div>
+          <select id="window-size" v-model="selection" :disabled="busy">
             <option v-for="n in windows" :key="n" :value="n" :disabled="n > s.saved.length">
               {{ n }} 期{{ n === defaultWindow ? '（默认）' : '' }}
             </option>
             <option value="all" :disabled="s.saved.length <= 15">全部（{{ s.saved.length }} 期）</option>
           </select>
-        </label>
-        <RouterLink class="link" to="/pick?view=results">回测结果</RouterLink>
+        </div>
         <label
           >候选注数
           <select v-model.number="count" :disabled="busy">
@@ -155,7 +171,10 @@ async function save() {
         </label>
         <button class="primary" :disabled="busy || insufficient">生成候选</button>
       </form>
-      <small>按最近 5 期、15 期和 {{ trainingWindow }} 期做多周期排名。候选仅供研究，尚无证据表明能稳定提高命中率。</small>
+      <small
+        >M03 · 按最近 5 期、15 期和
+        {{ trainingWindow }} 期做多周期排名。候选仅供研究，尚无证据表明能稳定提高命中率。</small
+      >
       <p v-if="s.saved.length <= 15">多周期排名至少需要 16 期，请补充数据或切换至只读历史库。</p>
       <p v-else-if="insufficient">
         当前库有 {{ s.saved.length }} 期，所选窗口需要 {{ trainingWindow }} 期。
@@ -164,7 +183,7 @@ async function save() {
       <p v-if="busy" role="status">正在处理…</p>
       <p v-if="error" class="warning" role="alert">{{ error }}</p>
       <template v-if="draft">
-        <div v-for="(ticket, i) in draft.top" :key="i"><Balls :draw="ticket" /></div>
+        <TicketActions :tickets="draft.top" />
         <form class="flex" @submit.prevent="save">
           <label
             >确认目标期号
@@ -182,9 +201,12 @@ async function save() {
       </template>
     </section>
     <section class="card">
-      <h2>我的开奖记录</h2>
+      <div class="row">
+        <h2>最近锁定</h2>
+        <RouterLink class="link" to="/predictions">我的预测 →</RouterLink>
+      </div>
       <p v-if="!entries.length">当前数据集还没有锁定的候选。</p>
-      <details v-for="entry in entries" :key="entry.id">
+      <details v-for="entry in entries.slice(0, 3)" :key="entry.id">
         <summary>
           {{ entry.target }} 期 ·
           {{ entry.verificationWarning ? '待核实' : entry.actual ? '已核对' : '等待开奖入库' }}
@@ -208,6 +230,35 @@ async function save() {
 </template>
 
 <style scoped>
+.settings {
+  display: grid;
+  position: relative;
+  grid-template-columns: minmax(160px, 2fr) minmax(92px, 1fr) minmax(120px, 1fr);
+  gap: 14px;
+}
+.settings label {
+  display: grid;
+  gap: 10px;
+}
+.settings select {
+  width: 100%;
+}
+.window-field .row {
+  gap: 4px;
+  margin: 0;
+}
+.window-field .link {
+  padding: 0;
+}
+@media (max-width: 700px) {
+  .settings {
+    grid-template-columns: minmax(150px, 1.6fr) 1fr;
+  }
+  .settings button {
+    grid-column: 1/-1;
+  }
+}
+
 form {
   align-items: end;
 }

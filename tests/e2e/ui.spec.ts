@@ -9,7 +9,7 @@ test('responsive dashboard and all routes', async ({ page }, info) => {
       ['home', '.hero'],
       ['trend', 'table'],
       ['history', 'article'],
-      ['analysis', '.heat'],
+      ['analysis', '.graph'],
       ['lab', 'select'],
     ]) {
       await page.goto('/#/' + path)
@@ -34,7 +34,9 @@ test('preview → demo → historical cutoff → red 08 → hit record', async (
   await page.getByLabel('截止期号').fill('2000005')
   await page.getByText('应用区间').click()
   await expect(page.locator('.prize h2')).toContainText('2000005')
-  await page.locator('nav a[href="#/analysis"]').click()
+  await page.getByRole('button', { name: '更多', exact: true }).click()
+  await page.locator('dialog a[href="#/analysis"]').click()
+  await page.getByText('冷热明细').click()
   await page.locator('button.stats').nth(7).click()
   await expect(page.locator('dialog')).toContainText('33.33%')
   await expect(page.locator('dialog')).toContainText('当前遗漏2 期')

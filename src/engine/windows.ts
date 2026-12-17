@@ -1,5 +1,5 @@
 import { defaults, propose } from './models'
-import { backHits, type Draw, type Game } from '../domain'
+import { rules, backHits, type Draw, type Game } from '../domain'
 
 export const windows = [30, 60, 100, 200, 500, 1000]
 export const start = Math.max(...windows)
@@ -24,7 +24,7 @@ export function compareWindow(rows: Draw[], game: Game, size: number) {
       const b = backHits(actual, ticket)
       front += a
       back += b
-      if (game === 'ssq' ? b === 1 || a >= 4 : b === 2 || a + b >= 3) hits++
+      if (qualifies(game, a, b)) hits++
     }
     return { front, back, hits }
   })
@@ -37,4 +37,25 @@ export function compareWindow(rows: Draw[], game: Game, size: number) {
     back: scores.reduce((sum, r) => sum + r.back, 0) / (scores.length * 3),
     hitTickets: scores.reduce((sum, r) => sum + r.hits, 0),
   }
+}
+export function qualifies(game: Game, a: number, b: number) {
+  return game === 'ssq' ? b === 1 || a >= 4 : b === 2 || a + b >= 3
+}
+// Three independent uniform tickets, with replacement.
+export function randomRate(game: Game) {
+  const { size, count, backSize, backCount } = rules[game]
+  function choose(n: number, k: number) {
+    let v = 1
+    for (let i = 1; i <= k; i++) v = (v * (n - i + 1)) / i
+    return v
+  }
+  function probability(n: number, k: number, h: number) {
+    return (choose(k, h) * choose(n - k, k - h)) / choose(n, k)
+  }
+  let p = 0
+  for (let a = 0; a <= count; a++)
+    for (let b = 0; b <= backCount; b++) {
+      if (qualifies(game, a, b)) p += probability(size, count, a) * probability(backSize, backCount, b)
+    }
+  return 1 - (1 - p) ** 3
 }
