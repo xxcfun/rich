@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Replay from '../components/Replay.vue'
 import { computed, ref, shallowRef, toRaw, onBeforeUnmount, onMounted } from 'vue'
 import { ArrowLeft, Play, RotateCcw, Download, History, SlidersHorizontal } from '@lucide/vue'
 import { useData } from '../stores/data'
@@ -212,6 +213,7 @@ function download(format: 'json' | 'csv') {
       <RouterLink class="link" to="/lab"><ArrowLeft />实验室</RouterLink
       ><small>{{ s.current?.name }} · 全库 {{ n }} 期</small>
     </div>
+    <Replay :key="s.game" />
     <div class="workbench">
       <form class="card parameters" @submit.prevent="run()">
         <div class="row">
