@@ -4,10 +4,22 @@ import { useData } from '../stores/data'
 import { backHits } from '../domain'
 import { defaults, type Proposal, type Spec } from '../engine/models'
 import { forecasts, record, type Forecast } from '../data/strategies'
+import WindowResults from './WindowResults.vue'
+import { windows } from '../engine/windows'
 import Balls from '../components/Balls.vue'
 
 const s = useData()
 const count = ref(3)
+
+const defaultWindow = computed(() => (s.game === 'dlt' ? 60 : 100))
+const selection = ref<number | 'all'>(defaultWindow.value)
+const trainingWindow = computed(() =>
+  selection.value === 'all' ? s.saved.length : selection.value,
+)
+const insufficient = computed(() => trainingWindow.value <= 15 || s.saved.length < trainingWindow.value)
+watch(defaultWindow, (value) => {
+  selection.value = value
+})
 const target = ref('')
 const error = ref('')
 const busy = ref(false)
@@ -55,7 +67,14 @@ onBeforeUnmount(() => {
   stop()
 })
 
+watch([selection, count], () => {
+  draft.value = undefined
+  saved.value = false
+  error.value = ''
+})
+
 function generate() {
+  if (insufficient.value) return
   stop()
   saved.value = false
   draft.value = undefined
@@ -63,7 +82,7 @@ function generate() {
   const spec: Spec = {
     game: s.game,
     strategy: 'M03',
-    window: 30,
+    window: trainingWindow.value,
     count: count.value,
     seed: s.game + '-2026',
     options: defaults(s.game),
@@ -103,7 +122,8 @@ async function save() {
 </script>
 
 <template>
-  <div class="stack">
+  <WindowResults v-if="$route.query.view === 'results'" />
+  <div v-else class="stack">
     <section class="card stack">
       <div class="row">
         <h2>{{ s.rule.name }} · 下一期候选</h2>
@@ -118,15 +138,29 @@ async function save() {
       </div>
       <form class="flex" @submit.prevent="generate">
         <label
+          >训练窗口
+          <select v-model="selection" :disabled="busy">
+            <option v-for="n in windows" :key="n" :value="n" :disabled="n > s.saved.length">
+              {{ n }} 期{{ n === defaultWindow ? '（默认）' : '' }}
+            </option>
+            <option value="all" :disabled="s.saved.length <= 15">全部（{{ s.saved.length }} 期）</option>
+          </select>
+        </label>
+        <RouterLink class="link" to="/pick?view=results">回测结果</RouterLink>
+        <label
           >候选注数
           <select v-model.number="count" :disabled="busy">
             <option v-for="n in [1, 3, 5, 10]" :key="n" :value="n">{{ n }} 注</option>
           </select>
         </label>
-        <button class="primary" :disabled="busy || s.saved.length < 30">生成候选</button>
+        <button class="primary" :disabled="busy || insufficient">生成候选</button>
       </form>
-      <small>默认使用最近 30 期做多周期排名。候选仅供研究，尚无证据表明能稳定提高命中率。</small>
-      <p v-if="s.saved.length < 30">当前库不足 30 期，可切换至只读历史库。</p>
+      <small>按最近 5 期、15 期和 {{ trainingWindow }} 期做多周期排名。候选仅供研究，尚无证据表明能稳定提高命中率。</small>
+      <p v-if="s.saved.length <= 15">多周期排名至少需要 16 期，请补充数据或切换至只读历史库。</p>
+      <p v-else-if="insufficient">
+        当前库有 {{ s.saved.length }} 期，所选窗口需要 {{ trainingWindow }} 期。
+        {{ s.saved.length >= 30 ? '请选择较短的训练窗口或补充数据。' : '可选择全部或补充数据。' }}
+      </p>
       <p v-if="busy" role="status">正在处理…</p>
       <p v-if="error" class="warning" role="alert">{{ error }}</p>
       <template v-if="draft">
